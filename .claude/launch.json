@@ -1,0 +1,54 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tcgcollection",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/rrayg/OneDrive/Documentos/Github/TCGCollection",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5199",
+        "--strictPort"
+      ],
+      "port": 5199
+    },
+    {
+      "name": "tcgcollection-mock",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/rrayg/OneDrive/Documentos/Github/TCGCollection",
+        "run",
+        "dev",
+        "--",
+        "--mode",
+        "mock",
+        "--port",
+        "5198",
+        "--strictPort"
+      ],
+      "port": 5198
+    },
+    {
+      "name": "tcgcollection-personal",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:/Users/rrayg/OneDrive/Documentos/Github/TCGCollection",
+        "run",
+        "dev",
+        "--",
+        "--mode",
+        "personal",
+        "--port",
+        "5197",
+        "--strictPort"
+      ],
+      "port": 5197
+    }
+  ]
+}

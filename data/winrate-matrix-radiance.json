@@ -1,0 +1,6954 @@
+{
+  "metagame": "Radiance Metagame",
+  "matchesAnalyzed": 11479,
+  "legends": [
+    {
+      "name": "Riven, The Exile",
+      "overallWinrate": 58.27,
+      "matches": 3978
+    },
+    {
+      "name": "Kai'sa, Daughter of the Void",
+      "overallWinrate": 53.5,
+      "matches": 2643
+    },
+    {
+      "name": "Kennen, Heart of the Tempest",
+      "overallWinrate": 57.08,
+      "matches": 2344
+    },
+    {
+      "name": "Rengar, Pridestalker",
+      "overallWinrate": 50.58,
+      "matches": 1028
+    },
+    {
+      "name": "Master Yi, Wuju Bladesman",
+      "overallWinrate": 48.45,
+      "matches": 807
+    },
+    {
+      "name": "Vex, Gloomist",
+      "overallWinrate": 51.5,
+      "matches": 769
+    },
+    {
+      "name": "Akali, Rogue Assassin",
+      "overallWinrate": 48.04,
+      "matches": 741
+    },
+    {
+      "name": "Leblanc, Deceiver",
+      "overallWinrate": 49.33,
+      "matches": 675
+    },
+    {
+      "name": "Lillia, Bashful Bloom",
+      "overallWinrate": 46.32,
+      "matches": 598
+    },
+    {
+      "name": "Jayce, Defender of Tomorrow",
+      "overallWinrate": 52.65,
+      "matches": 585
+    },
+    {
+      "name": "Evelynn, Agony's Embrace",
+      "overallWinrate": 41.22,
+      "matches": 558
+    },
+    {
+      "name": "Irelia, Blade Dancer",
+      "overallWinrate": 46.89,
+      "matches": 546
+    },
+    {
+      "name": "Reksai, Void Burrower",
+      "overallWinrate": 51.79,
+      "matches": 531
+    },
+    {
+      "name": "Mordekaiser, Iron Revenant",
+      "overallWinrate": 42.68,
+      "matches": 471
+    },
+    {
+      "name": "Viktor, Herald of the Arcane",
+      "overallWinrate": 42.35,
+      "matches": 451
+    },
+    {
+      "name": "Orianna, Lady of Clockwork",
+      "overallWinrate": 42.3,
+      "matches": 409
+    },
+    {
+      "name": "Khazix, Voidreaver",
+      "overallWinrate": 47.04,
+      "matches": 406
+    },
+    {
+      "name": "Diana, Scorn of the Moon",
+      "overallWinrate": 49.38,
+      "matches": 401
+    },
+    {
+      "name": "Azir, Emperor of the Sands",
+      "overallWinrate": 46.41,
+      "matches": 390
+    },
+    {
+      "name": "Nasus, Curator of the Sands",
+      "overallWinrate": 44.69,
+      "matches": 358
+    },
+    {
+      "name": "Seraphine, Starry-Eyed Songstress",
+      "overallWinrate": 36.65,
+      "matches": 352
+    },
+    {
+      "name": "Ekko, Boy Who Shattered Time",
+      "overallWinrate": 42.52,
+      "matches": 341
+    },
+    {
+      "name": "Ornn, Fire Below the Mountain",
+      "overallWinrate": 41.81,
+      "matches": 287
+    },
+    {
+      "name": "Jarvaniv, Exemplar of Demacia",
+      "overallWinrate": 37.99,
+      "matches": 229
+    },
+    {
+      "name": "Master Yi, Wuju Master",
+      "overallWinrate": 47.37,
+      "matches": 228
+    },
+    {
+      "name": "Pyke, Bloodharbor Ripper",
+      "overallWinrate": 48.51,
+      "matches": 202
+    },
+    {
+      "name": "Ziggs, Hexplosives Expert",
+      "overallWinrate": 31.5,
+      "matches": 200
+    },
+    {
+      "name": "Jhin, Virtuoso",
+      "overallWinrate": 41.9,
+      "matches": 179
+    },
+    {
+      "name": "Vi, Piltover Enforcer",
+      "overallWinrate": 47.49,
+      "matches": 179
+    },
+    {
+      "name": "Ksante, Pride of Nazumah",
+      "overallWinrate": 32.3,
+      "matches": 161
+    },
+    {
+      "name": "Sett, The Boss",
+      "overallWinrate": 53.55,
+      "matches": 155
+    },
+    {
+      "name": "Ivern, Green Father",
+      "overallWinrate": 44.67,
+      "matches": 150
+    },
+    {
+      "name": "Zed, Master of Shadows",
+      "overallWinrate": 33.33,
+      "matches": 138
+    },
+    {
+      "name": "Shen, Eye of Twilight",
+      "overallWinrate": 37.5,
+      "matches": 136
+    },
+    {
+      "name": "Ambessa, Matriarch of War",
+      "overallWinrate": 39.39,
+      "matches": 132
+    },
+    {
+      "name": "Poppy, Keeper of the Hammer",
+      "overallWinrate": 46.97,
+      "matches": 132
+    },
+    {
+      "name": "Mel, Soul's Reflection",
+      "overallWinrate": 42.75,
+      "matches": 131
+    },
+    {
+      "name": "Ezreal, Prodigal Explorer",
+      "overallWinrate": 41.6,
+      "matches": 125
+    },
+    {
+      "name": "Fiora, Grand Duelist",
+      "overallWinrate": 47.2,
+      "matches": 125
+    },
+    {
+      "name": "Lucian, Purifier",
+      "overallWinrate": 39.81,
+      "matches": 108
+    },
+    {
+      "name": "Volibear, Relentless Storm",
+      "overallWinrate": 44.66,
+      "matches": 103
+    },
+    {
+      "name": "Renekton, Butcher of the Sands",
+      "overallWinrate": 40.91,
+      "matches": 88
+    },
+    {
+      "name": "Leona, Radiant Dawn",
+      "overallWinrate": 38.36,
+      "matches": 73
+    },
+    {
+      "name": "Teemo, Swift Scout",
+      "overallWinrate": 40.91,
+      "matches": 66
+    }
+  ],
+  "matrix": {
+    "Riven, The Exile": {
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 51,
+        "matches": 818
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 49,
+        "matches": 663
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 59,
+        "matches": 189
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 58,
+        "matches": 185
+      },
+      "Vex, Gloomist": {
+        "winrate": 54,
+        "matches": 125
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 67,
+        "matches": 147
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 68,
+        "matches": 130
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 70,
+        "matches": 103
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 47,
+        "matches": 165
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 59,
+        "matches": 85
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 68,
+        "matches": 109
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 45,
+        "matches": 139
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 72,
+        "matches": 64
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 63,
+        "matches": 95
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 67,
+        "matches": 49
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 51,
+        "matches": 73
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 59,
+        "matches": 75
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 73,
+        "matches": 83
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 73,
+        "matches": 56
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 92,
+        "matches": 36
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 70,
+        "matches": 47
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 64,
+        "matches": 56
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 71,
+        "matches": 31
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 63,
+        "matches": 24
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 62,
+        "matches": 34
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 78,
+        "matches": 32
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 80,
+        "matches": 25
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 73,
+        "matches": 22
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 88,
+        "matches": 16
+      },
+      "Sett, The Boss": {
+        "winrate": 62,
+        "matches": 42
+      },
+      "Ivern, Green Father": {
+        "winrate": 58,
+        "matches": 12
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 10
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 91,
+        "matches": 11
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 79,
+        "matches": 14
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 73,
+        "matches": 15
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 70,
+        "matches": 23
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 80,
+        "matches": 30
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 56,
+        "matches": 25
+      },
+      "Lucian, Purifier": {
+        "winrate": 76,
+        "matches": 17
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 63,
+        "matches": 19
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 62,
+        "matches": 21
+      }
+    },
+    "Kai'sa, Daughter of the Void": {
+      "Riven, The Exile": {
+        "winrate": 49,
+        "matches": 818
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 50,
+        "matches": 369
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 55,
+        "matches": 123
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 54,
+        "matches": 122
+      },
+      "Vex, Gloomist": {
+        "winrate": 62,
+        "matches": 94
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 61,
+        "matches": 84
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 51,
+        "matches": 77
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 39,
+        "matches": 59
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 42,
+        "matches": 66
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 77,
+        "matches": 52
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 48,
+        "matches": 100
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 61,
+        "matches": 79
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 55,
+        "matches": 33
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 56,
+        "matches": 66
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 65,
+        "matches": 34
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 65,
+        "matches": 51
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 73,
+        "matches": 37
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 33,
+        "matches": 51
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 70,
+        "matches": 30
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 88,
+        "matches": 17
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 56,
+        "matches": 32
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 58,
+        "matches": 12
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 91,
+        "matches": 11
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 89,
+        "matches": 9
+      },
+      "Sett, The Boss": {
+        "winrate": 44,
+        "matches": 34
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 50,
+        "matches": 8
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 62,
+        "matches": 13
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 42,
+        "matches": 12
+      },
+      "Lucian, Purifier": {
+        "winrate": 63,
+        "matches": 19
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 62,
+        "matches": 13
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 86,
+        "matches": 7
+      }
+    },
+    "Kennen, Heart of the Tempest": {
+      "Riven, The Exile": {
+        "winrate": 51,
+        "matches": 663
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 50,
+        "matches": 369
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 54,
+        "matches": 125
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 56,
+        "matches": 86
+      },
+      "Vex, Gloomist": {
+        "winrate": 63,
+        "matches": 94
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 49,
+        "matches": 69
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 64,
+        "matches": 66
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 77,
+        "matches": 61
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 74,
+        "matches": 58
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 67,
+        "matches": 36
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 54,
+        "matches": 72
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 52,
+        "matches": 58
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 75,
+        "matches": 40
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 64,
+        "matches": 53
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 68,
+        "matches": 25
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 52,
+        "matches": 54
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 59,
+        "matches": 41
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 60,
+        "matches": 40
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 67,
+        "matches": 21
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 56,
+        "matches": 18
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 59,
+        "matches": 29
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 52,
+        "matches": 27
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 88,
+        "matches": 16
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 78,
+        "matches": 23
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 85,
+        "matches": 13
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 83,
+        "matches": 12
+      },
+      "Sett, The Boss": {
+        "winrate": 64,
+        "matches": 11
+      },
+      "Ivern, Green Father": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 88,
+        "matches": 8
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 60,
+        "matches": 15
+      },
+      "Lucian, Purifier": {
+        "winrate": 53,
+        "matches": 15
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 6
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 60,
+        "matches": 5
+      }
+    },
+    "Rengar, Pridestalker": {
+      "Riven, The Exile": {
+        "winrate": 41,
+        "matches": 189
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 45,
+        "matches": 123
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 46,
+        "matches": 125
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 50,
+        "matches": 40
+      },
+      "Vex, Gloomist": {
+        "winrate": 46,
+        "matches": 35
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 51,
+        "matches": 41
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 63,
+        "matches": 30
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 57,
+        "matches": 35
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 28,
+        "matches": 32
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 50,
+        "matches": 28
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 59,
+        "matches": 27
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 58,
+        "matches": 24
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 72,
+        "matches": 25
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 70,
+        "matches": 20
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 60,
+        "matches": 20
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 43,
+        "matches": 14
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 28,
+        "matches": 18
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 42,
+        "matches": 24
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 60,
+        "matches": 15
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 77,
+        "matches": 13
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 68,
+        "matches": 19
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 50,
+        "matches": 8
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 78,
+        "matches": 9
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 15
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Sett, The Boss": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 2
+      }
+    },
+    "Master Yi, Wuju Bladesman": {
+      "Riven, The Exile": {
+        "winrate": 42,
+        "matches": 185
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 46,
+        "matches": 122
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 44,
+        "matches": 86
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 40
+      },
+      "Vex, Gloomist": {
+        "winrate": 48,
+        "matches": 21
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 53,
+        "matches": 17
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 48,
+        "matches": 25
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 74,
+        "matches": 19
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 31,
+        "matches": 26
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 63,
+        "matches": 19
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 63,
+        "matches": 24
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 20
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 63,
+        "matches": 19
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 57,
+        "matches": 14
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 79,
+        "matches": 14
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 39,
+        "matches": 18
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 60,
+        "matches": 15
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Sett, The Boss": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Lucian, Purifier": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 3
+      }
+    },
+    "Vex, Gloomist": {
+      "Riven, The Exile": {
+        "winrate": 46,
+        "matches": 125
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 38,
+        "matches": 94
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 37,
+        "matches": 94
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 54,
+        "matches": 35
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 52,
+        "matches": 21
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 49,
+        "matches": 35
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 65,
+        "matches": 17
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 88,
+        "matches": 26
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 63,
+        "matches": 16
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 75,
+        "matches": 24
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 57,
+        "matches": 14
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 13,
+        "matches": 16
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 45,
+        "matches": 22
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 61,
+        "matches": 23
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 75,
+        "matches": 12
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 65,
+        "matches": 17
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 86,
+        "matches": 14
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 78,
+        "matches": 9
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 80,
+        "matches": 10
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Lucian, Purifier": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 50,
+        "matches": 2
+      }
+    },
+    "Akali, Rogue Assassin": {
+      "Riven, The Exile": {
+        "winrate": 33,
+        "matches": 147
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 39,
+        "matches": 84
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 51,
+        "matches": 69
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 49,
+        "matches": 41
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 47,
+        "matches": 17
+      },
+      "Vex, Gloomist": {
+        "winrate": 51,
+        "matches": 35
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 22,
+        "matches": 27
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 75,
+        "matches": 20
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 32,
+        "matches": 25
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 66,
+        "matches": 29
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 25,
+        "matches": 12
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 41,
+        "matches": 17
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 61,
+        "matches": 18
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 67,
+        "matches": 9
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 67,
+        "matches": 18
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 67,
+        "matches": 15
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 62,
+        "matches": 13
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 82,
+        "matches": 11
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 56,
+        "matches": 16
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Lucian, Purifier": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Leblanc, Deceiver": {
+      "Riven, The Exile": {
+        "winrate": 32,
+        "matches": 130
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 49,
+        "matches": 77
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 36,
+        "matches": 66
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 37,
+        "matches": 30
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 52,
+        "matches": 25
+      },
+      "Vex, Gloomist": {
+        "winrate": 35,
+        "matches": 17
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 78,
+        "matches": 27
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 41,
+        "matches": 17
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 43,
+        "matches": 14
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 56,
+        "matches": 18
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 65,
+        "matches": 17
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 29,
+        "matches": 17
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 65,
+        "matches": 17
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 89,
+        "matches": 9
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 72,
+        "matches": 18
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 45,
+        "matches": 11
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 75,
+        "matches": 12
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 88,
+        "matches": 8
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 6
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 2
+      }
+    },
+    "Lillia, Bashful Bloom": {
+      "Riven, The Exile": {
+        "winrate": 30,
+        "matches": 103
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 61,
+        "matches": 59
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 23,
+        "matches": 61
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 43,
+        "matches": 35
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 26,
+        "matches": 19
+      },
+      "Vex, Gloomist": {
+        "winrate": 12,
+        "matches": 26
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 25,
+        "matches": 20
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 59,
+        "matches": 17
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 67,
+        "matches": 9
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 44,
+        "matches": 18
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 36,
+        "matches": 11
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 100,
+        "matches": 6
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 64,
+        "matches": 11
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 18
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 71,
+        "matches": 14
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 82,
+        "matches": 11
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 75,
+        "matches": 12
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 80,
+        "matches": 10
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 22,
+        "matches": 9
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 78,
+        "matches": 9
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 2
+      }
+    },
+    "Jayce, Defender of Tomorrow": {
+      "Riven, The Exile": {
+        "winrate": 53,
+        "matches": 165
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 58,
+        "matches": 66
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 26,
+        "matches": 58
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 72,
+        "matches": 32
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 69,
+        "matches": 26
+      },
+      "Vex, Gloomist": {
+        "winrate": 38,
+        "matches": 16
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 68,
+        "matches": 25
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 57,
+        "matches": 14
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 33,
+        "matches": 9
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 40,
+        "matches": 15
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 55,
+        "matches": 11
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 73,
+        "matches": 11
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Sett, The Boss": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 33,
+        "matches": 3
+      }
+    },
+    "Evelynn, Agony's Embrace": {
+      "Riven, The Exile": {
+        "winrate": 41,
+        "matches": 85
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 23,
+        "matches": 52
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 33,
+        "matches": 36
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 28
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 37,
+        "matches": 19
+      },
+      "Vex, Gloomist": {
+        "winrate": 25,
+        "matches": 24
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 34,
+        "matches": 29
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 44,
+        "matches": 18
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 56,
+        "matches": 18
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 27,
+        "matches": 11
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 46,
+        "matches": 24
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 47,
+        "matches": 17
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 12
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 33,
+        "matches": 9
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 13,
+        "matches": 8
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 57,
+        "matches": 21
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Sett, The Boss": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Irelia, Blade Dancer": {
+      "Riven, The Exile": {
+        "winrate": 32,
+        "matches": 109
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 52,
+        "matches": 100
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 46,
+        "matches": 72
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 41,
+        "matches": 27
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 38,
+        "matches": 24
+      },
+      "Vex, Gloomist": {
+        "winrate": 43,
+        "matches": 14
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 75,
+        "matches": 12
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 35,
+        "matches": 17
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 64,
+        "matches": 11
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 60,
+        "matches": 15
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 73,
+        "matches": 11
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 67,
+        "matches": 15
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 38,
+        "matches": 16
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 25,
+        "matches": 4
+      }
+    },
+    "Reksai, Void Burrower": {
+      "Riven, The Exile": {
+        "winrate": 55,
+        "matches": 139
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 39,
+        "matches": 79
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 48,
+        "matches": 58
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 42,
+        "matches": 24
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 50,
+        "matches": 20
+      },
+      "Vex, Gloomist": {
+        "winrate": 88,
+        "matches": 16
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 71,
+        "matches": 17
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 45,
+        "matches": 11
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 33,
+        "matches": 15
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 82,
+        "matches": 11
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 83,
+        "matches": 12
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Lucian, Purifier": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 33,
+        "matches": 3
+      }
+    },
+    "Mordekaiser, Iron Revenant": {
+      "Riven, The Exile": {
+        "winrate": 28,
+        "matches": 64
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 45,
+        "matches": 33
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 25,
+        "matches": 40
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 28,
+        "matches": 25
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Vex, Gloomist": {
+        "winrate": 55,
+        "matches": 22
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 59,
+        "matches": 17
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 35,
+        "matches": 17
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 54,
+        "matches": 24
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 29,
+        "matches": 14
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 55,
+        "matches": 11
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 12
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 75,
+        "matches": 16
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 33,
+        "matches": 9
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 42,
+        "matches": 12
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Lucian, Purifier": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Viktor, Herald of the Arcane": {
+      "Riven, The Exile": {
+        "winrate": 37,
+        "matches": 95
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 44,
+        "matches": 66
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 36,
+        "matches": 53
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 30,
+        "matches": 20
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 37,
+        "matches": 19
+      },
+      "Vex, Gloomist": {
+        "winrate": 39,
+        "matches": 23
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 11,
+        "matches": 9
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 6
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 63,
+        "matches": 16
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 18,
+        "matches": 11
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 6
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 50,
+        "matches": 2
+      }
+    },
+    "Orianna, Lady of Clockwork": {
+      "Riven, The Exile": {
+        "winrate": 33,
+        "matches": 49
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 35,
+        "matches": 34
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 32,
+        "matches": 25
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 40,
+        "matches": 20
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 43,
+        "matches": 14
+      },
+      "Vex, Gloomist": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 39,
+        "matches": 18
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 28,
+        "matches": 18
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 36,
+        "matches": 11
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 53,
+        "matches": 17
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 71,
+        "matches": 14
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 22,
+        "matches": 9
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 45,
+        "matches": 11
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Ivern, Green Father": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 2
+      }
+    },
+    "Khazix, Voidreaver": {
+      "Riven, The Exile": {
+        "winrate": 49,
+        "matches": 73
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 35,
+        "matches": 51
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 48,
+        "matches": 54
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 57,
+        "matches": 14
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 21,
+        "matches": 14
+      },
+      "Vex, Gloomist": {
+        "winrate": 25,
+        "matches": 12
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 33,
+        "matches": 9
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 27,
+        "matches": 11
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 50,
+        "matches": 12
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 17,
+        "matches": 12
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 45,
+        "matches": 11
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 100,
+        "matches": 6
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Diana, Scorn of the Moon": {
+      "Riven, The Exile": {
+        "winrate": 41,
+        "matches": 75
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 27,
+        "matches": 37
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 41,
+        "matches": 41
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 72,
+        "matches": 18
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Vex, Gloomist": {
+        "winrate": 35,
+        "matches": 17
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 33,
+        "matches": 18
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 50,
+        "matches": 18
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 67,
+        "matches": 9
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 78,
+        "matches": 9
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 36,
+        "matches": 11
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 6
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Azir, Emperor of the Sands": {
+      "Riven, The Exile": {
+        "winrate": 27,
+        "matches": 83
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 67,
+        "matches": 51
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 40,
+        "matches": 40
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 58,
+        "matches": 24
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 61,
+        "matches": 18
+      },
+      "Vex, Gloomist": {
+        "winrate": 14,
+        "matches": 14
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 33,
+        "matches": 3
+      }
+    },
+    "Nasus, Curator of the Sands": {
+      "Riven, The Exile": {
+        "winrate": 27,
+        "matches": 56
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 30,
+        "matches": 30
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 33,
+        "matches": 21
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 40,
+        "matches": 15
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 69,
+        "matches": 13
+      },
+      "Vex, Gloomist": {
+        "winrate": 54,
+        "matches": 13
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 33,
+        "matches": 15
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 55,
+        "matches": 11
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 29,
+        "matches": 14
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 88,
+        "matches": 8
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 50,
+        "matches": 12
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Seraphine, Starry-Eyed Songstress": {
+      "Riven, The Exile": {
+        "winrate": 8,
+        "matches": 36
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 44,
+        "matches": 18
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 23,
+        "matches": 13
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Vex, Gloomist": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 38,
+        "matches": 13
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 18,
+        "matches": 11
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 43,
+        "matches": 21
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 25,
+        "matches": 16
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 13,
+        "matches": 8
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 25,
+        "matches": 12
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 13,
+        "matches": 8
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Ekko, Boy Who Shattered Time": {
+      "Riven, The Exile": {
+        "winrate": 30,
+        "matches": 47
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 12,
+        "matches": 17
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 41,
+        "matches": 29
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 32,
+        "matches": 19
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Vex, Gloomist": {
+        "winrate": 22,
+        "matches": 9
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 18,
+        "matches": 11
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 25,
+        "matches": 12
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 25,
+        "matches": 12
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 67,
+        "matches": 9
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 88,
+        "matches": 8
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 53,
+        "matches": 17
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Ornn, Fire Below the Mountain": {
+      "Riven, The Exile": {
+        "winrate": 36,
+        "matches": 56
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 44,
+        "matches": 32
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 48,
+        "matches": 27
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 8
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 40,
+        "matches": 15
+      },
+      "Vex, Gloomist": {
+        "winrate": 20,
+        "matches": 10
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 44,
+        "matches": 16
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Jarvaniv, Exemplar of Demacia": {
+      "Riven, The Exile": {
+        "winrate": 29,
+        "matches": 31
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 13,
+        "matches": 16
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 22,
+        "matches": 9
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Vex, Gloomist": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 20,
+        "matches": 10
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 55,
+        "matches": 11
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 75,
+        "matches": 12
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 47,
+        "matches": 17
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Master Yi, Wuju Master": {
+      "Riven, The Exile": {
+        "winrate": 38,
+        "matches": 24
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 42,
+        "matches": 12
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 22,
+        "matches": 23
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 0,
+        "matches": 15
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Vex, Gloomist": {
+        "winrate": 70,
+        "matches": 10
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 13,
+        "matches": 8
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 88,
+        "matches": 8
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 75,
+        "matches": 8
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Pyke, Bloodharbor Ripper": {
+      "Riven, The Exile": {
+        "winrate": 38,
+        "matches": 34
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 15,
+        "matches": 13
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 64,
+        "matches": 11
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Ziggs, Hexplosives Expert": {
+      "Riven, The Exile": {
+        "winrate": 22,
+        "matches": 32
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 9,
+        "matches": 11
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Vex, Gloomist": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 30,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Sett, The Boss": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Jhin, Virtuoso": {
+      "Riven, The Exile": {
+        "winrate": 20,
+        "matches": 25
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 31,
+        "matches": 13
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Vex, Gloomist": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 83,
+        "matches": 6
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Vi, Piltover Enforcer": {
+      "Riven, The Exile": {
+        "winrate": 27,
+        "matches": 22
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 60,
+        "matches": 10
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Vex, Gloomist": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 58,
+        "matches": 12
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 86,
+        "matches": 7
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 50,
+        "matches": 10
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Ksante, Pride of Nazumah": {
+      "Riven, The Exile": {
+        "winrate": 13,
+        "matches": 16
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 11,
+        "matches": 9
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 17,
+        "matches": 12
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Vex, Gloomist": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 33,
+        "matches": 12
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Sett, The Boss": {
+      "Riven, The Exile": {
+        "winrate": 38,
+        "matches": 42
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 56,
+        "matches": 34
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 36,
+        "matches": 11
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 100,
+        "matches": 5
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Ivern, Green Father": {
+      "Riven, The Exile": {
+        "winrate": 42,
+        "matches": 12
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 44,
+        "matches": 9
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 67,
+        "matches": 12
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Sett, The Boss": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 3
+      }
+    },
+    "Zed, Master of Shadows": {
+      "Riven, The Exile": {
+        "winrate": 0,
+        "matches": 10
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 38,
+        "matches": 8
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 0,
+        "matches": 6
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 78,
+        "matches": 9
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 6
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Lucian, Purifier": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 40,
+        "matches": 5
+      }
+    },
+    "Shen, Eye of Twilight": {
+      "Riven, The Exile": {
+        "winrate": 9,
+        "matches": 11
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Vex, Gloomist": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 33,
+        "matches": 3
+      }
+    },
+    "Ambessa, Matriarch of War": {
+      "Riven, The Exile": {
+        "winrate": 21,
+        "matches": 14
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Vex, Gloomist": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 100,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      }
+    },
+    "Poppy, Keeper of the Hammer": {
+      "Riven, The Exile": {
+        "winrate": 27,
+        "matches": 15
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Vex, Gloomist": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 63,
+        "matches": 8
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      }
+    },
+    "Mel, Soul's Reflection": {
+      "Riven, The Exile": {
+        "winrate": 30,
+        "matches": 23
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 50,
+        "matches": 8
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 43,
+        "matches": 7
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Vex, Gloomist": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 0,
+        "matches": 5
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 67,
+        "matches": 6
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 4
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 80,
+        "matches": 5
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 20,
+        "matches": 5
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Ezreal, Prodigal Explorer": {
+      "Riven, The Exile": {
+        "winrate": 20,
+        "matches": 30
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 38,
+        "matches": 13
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 13,
+        "matches": 8
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Vex, Gloomist": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 40,
+        "matches": 10
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 50,
+        "matches": 2
+      }
+    },
+    "Fiora, Grand Duelist": {
+      "Riven, The Exile": {
+        "winrate": 44,
+        "matches": 25
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 58,
+        "matches": 12
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 40,
+        "matches": 15
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Vex, Gloomist": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 50,
+        "matches": 6
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Lucian, Purifier": {
+      "Riven, The Exile": {
+        "winrate": 24,
+        "matches": 17
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 37,
+        "matches": 19
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 47,
+        "matches": 15
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Vex, Gloomist": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 57,
+        "matches": 7
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Ivern, Green Father": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Volibear, Relentless Storm": {
+      "Riven, The Exile": {
+        "winrate": 37,
+        "matches": 19
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 46,
+        "matches": 13
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 56,
+        "matches": 9
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 71,
+        "matches": 7
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 33,
+        "matches": 6
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ezreal, Prodigal Explorer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lucian, Purifier": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Renekton, Butcher of the Sands": {
+      "Riven, The Exile": {
+        "winrate": 25,
+        "matches": 8
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 0,
+        "matches": 6
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 22,
+        "matches": 9
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 2
+      },
+      "Diana, Scorn of the Moon": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 17,
+        "matches": 6
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 0,
+        "matches": 3
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 33,
+        "matches": 3
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Ivern, Green Father": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Zed, Master of Shadows": {
+        "winrate": 60,
+        "matches": 5
+      },
+      "Shen, Eye of Twilight": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ambessa, Matriarch of War": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Poppy, Keeper of the Hammer": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 0,
+        "matches": 1
+      }
+    },
+    "Leona, Radiant Dawn": {
+      "Riven, The Exile": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 38,
+        "matches": 13
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 29,
+        "matches": 7
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Master Yi, Wuju Bladesman": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Vex, Gloomist": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 25,
+        "matches": 4
+      },
+      "Leblanc, Deceiver": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Evelynn, Agony's Embrace": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Viktor, Herald of the Arcane": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 50,
+        "matches": 4
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Nasus, Curator of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Seraphine, Starry-Eyed Songstress": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Master Yi, Wuju Master": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Pyke, Bloodharbor Ripper": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Ziggs, Hexplosives Expert": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Vi, Piltover Enforcer": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ivern, Green Father": {
+        "winrate": 100,
+        "matches": 3
+      },
+      "Mel, Soul's Reflection": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Fiora, Grand Duelist": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Volibear, Relentless Storm": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Teemo, Swift Scout": {
+        "winrate": 100,
+        "matches": 1
+      }
+    },
+    "Teemo, Swift Scout": {
+      "Riven, The Exile": {
+        "winrate": 38,
+        "matches": 21
+      },
+      "Kai'sa, Daughter of the Void": {
+        "winrate": 14,
+        "matches": 7
+      },
+      "Kennen, Heart of the Tempest": {
+        "winrate": 40,
+        "matches": 5
+      },
+      "Rengar, Pridestalker": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Vex, Gloomist": {
+        "winrate": 50,
+        "matches": 2
+      },
+      "Akali, Rogue Assassin": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Lillia, Bashful Bloom": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Jayce, Defender of Tomorrow": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Irelia, Blade Dancer": {
+        "winrate": 75,
+        "matches": 4
+      },
+      "Reksai, Void Burrower": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Mordekaiser, Iron Revenant": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Orianna, Lady of Clockwork": {
+        "winrate": 0,
+        "matches": 2
+      },
+      "Khazix, Voidreaver": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Azir, Emperor of the Sands": {
+        "winrate": 67,
+        "matches": 3
+      },
+      "Ekko, Boy Who Shattered Time": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ornn, Fire Below the Mountain": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jarvaniv, Exemplar of Demacia": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Jhin, Virtuoso": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Ksante, Pride of Nazumah": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Sett, The Boss": {
+        "winrate": 0,
+        "matches": 1
+      },
+      "Renekton, Butcher of the Sands": {
+        "winrate": 100,
+        "matches": 1
+      },
+      "Leona, Radiant Dawn": {
+        "winrate": 0,
+        "matches": 1
+      }
+    }
+  },
+  "source": {
+    "metagame": "5",
+    "relevance": "2",
+    "dateRange": "last_six_months",
+    "scrapedAt": "2026-11-08T15:14:21.018Z"
+  }
+}
