@@ -17,6 +17,7 @@ import fs from 'fs/promises'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { buildDeckCards } from './build-deck-cards.mjs'
+import { planCardFetches } from './card-fetch-plan.mjs'
 
 chromium.use(StealthPlugin())
 
@@ -301,8 +302,8 @@ function aggregateLegendCards(legendName, group, chosen) {
 //
 // Works in three phases so deck pages can be fetched in parallel:
 //   1. Plan   — pick each legend's top-8 sample candidates and list the
-//               uncached deck pages we need, popular legends first, up to the
-//               global fetch budget.
+//               uncached deck pages we need, sharing the global fetch
+//               budget so the legends with the fewest lists go first.
 //   2. Fetch  — pull those pages concurrently across the `pages` pool, writing
 //               results into the cache (persisted periodically so an
 //               interrupted run resumes from where it left off).
@@ -315,7 +316,7 @@ async function buildLegendCardAnalysis(pages, decks, cache, saveCache) {
     groups.get(key).push(d)
   }
 
-  // Popular legends first so they get priority on the fetch budget.
+  // Most-played first: breaks ties when sharing the fetch budget.
   const ordered = [...groups.entries()].sort((a, b) => b[1].length - a[1].length)
 
   // Only analyse top-8 finishers so the card lists reflect competitive,
@@ -340,26 +341,14 @@ async function buildLegendCardAnalysis(pages, decks, cache, saveCache) {
   // latest (always-uncached) decks every run, ignoring the still-valid cached
   // samples that slipped to positions 9+. That made each run re-scan hundreds
   // of decks instead of only the genuinely new ones.
-  let budget = MAX_CARD_DECKS
-  const toFetch = []
-  const queued = new Set()
-  for (const [legendName] of ordered) {
-    const candidates = legendCandidates.get(legendName)
-    const cachedCount = candidates.filter((d) => cache[d.deckId]?.cards?.length).length
-    let need = CARDS_PER_LEGEND - cachedCount
-    if (need <= 0) continue // already have a full sample from cache — no fetch
-    for (const d of candidates) {
-      if (need <= 0) break
-      if (cache[d.deckId]?.cards?.length) continue
-      if (budget <= 0) break
-      if (!queued.has(d.deckId)) {
-        queued.add(d.deckId)
-        toFetch.push(d)
-        budget--
-      }
-      need--
-    }
-  }
+  // The budget is shared across legends (fewest lists first), so a capped run
+  // covers every legend instead of only the most-played few.
+  const toFetch = planCardFetches(
+    ordered.map(([legendName]) => [legendName, legendCandidates.get(legendName)]),
+    (d) => Boolean(cache[d.deckId]?.cards?.length),
+    { budget: MAX_CARD_DECKS, perLegend: CARDS_PER_LEGEND }
+  )
+  const queued = new Set(toFetch.map((d) => d.deckId))
 
   // --- Phase 2: fetch the planned pages in parallel ------------------------
   let fetched = 0

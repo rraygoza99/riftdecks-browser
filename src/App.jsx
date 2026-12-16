@@ -259,7 +259,8 @@ export default function App() {
   useEffect(() => {
     setLoading(true)
     setError(null)
-    fetch(`/decks.json?d=${new Date().toISOString().slice(0, 10)}`)
+    // no-cache: revalidate with the server so a same-day deploy is picked up.
+    fetch(`/decks.json?d=${new Date().toISOString().slice(0, 10)}`, { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json()
