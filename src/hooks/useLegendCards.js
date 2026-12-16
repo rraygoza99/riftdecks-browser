@@ -5,7 +5,7 @@ let cachedPromise = null
 
 function fetchLegendCards() {
   if (!cachedPromise) {
-    cachedPromise = fetch(`/legend-cards.json?d=${new Date().toISOString().slice(0, 10)}`)
+    cachedPromise = fetch(`/legend-cards.json?d=${new Date().toISOString().slice(0, 10)}`, { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json()
