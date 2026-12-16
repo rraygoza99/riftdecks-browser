@@ -10753,5 +10753,3240 @@
       ]
     },
     "tags": []
+  },
+  "RAD-116": null,
+  "RAD-129": null,
+  "RAD-151": null,
+  "RAD-156": null,
+  "RAD-136": null,
+  "RAD-155": null,
+  "RAD-132": null,
+  "RAD-149": null,
+  "RAD-152": null,
+  "RAD-150": null,
+  "SFD-197": {
+    "name": "Azir - Emperor of the Sands",
+    "riftbound_id": "sfd-197-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Calm",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Azir"
+    ]
+  },
+  "RAD-138": null,
+  "SFD-033": {
+    "name": "Doran's Shield",
+    "riftbound_id": "sfd-033-221",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "SFD-153": {
+    "name": "Eye of the Herald",
+    "riftbound_id": "sfd-153-221",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "SFD-198": {
+    "name": "Arise!",
+    "riftbound_id": "sfd-198-221",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Azir"
+    ]
+  },
+  "SFD-154": {
+    "name": "Guards!",
+    "riftbound_id": "sfd-154-221",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-210": {
+    "name": "Hall of Legends",
+    "riftbound_id": "sfd-210-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-130": null,
+  "OGS-017": {
+    "name": "Annie - Dark Child (Starter)",
+    "riftbound_id": "ogs-017-024",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Fury",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Annie"
+    ]
+  },
+  "RAD-170": null,
+  "OGN-226": {
+    "name": "Spectral Matron",
+    "riftbound_id": "ogn-226-298",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Spirit",
+      "Shadow Isles"
+    ]
+  },
+  "RAD-002": null,
+  "OGN-218": {
+    "name": "Vanguard Captain",
+    "riftbound_id": "ogn-218-298",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Elite",
+      "Demacia"
+    ]
+  },
+  "RAD-144": null,
+  "RAD-123": null,
+  "RAD-117": null,
+  "RAD-121": null,
+  "OGN-302": {
+    "name": "Darius - Hand of Noxus (Overnumbered)",
+    "riftbound_id": "ogn-302-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Fury",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Darius"
+    ]
+  },
+  "UNL-191": {
+    "name": "Master Yi - Wuju Master",
+    "riftbound_id": "unl-191-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Calm",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Master Yi"
+    ]
+  },
+  "SFD-166": {
+    "name": "Rally the Troops",
+    "riftbound_id": "sfd-166-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-217": {
+    "name": "Trifarian Gloryseeker",
+    "riftbound_id": "ogn-217-298",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Trifarian",
+      "Noxus"
+    ]
+  },
+  "SFD-195": {
+    "name": "Irelia - Blade Dancer",
+    "riftbound_id": "sfd-195-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Calm",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Irelia"
+    ]
+  },
+  "SFD-196": {
+    "name": "Defiant Dance",
+    "riftbound_id": "sfd-196-221",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Irelia"
+    ]
+  },
+  "SFD-185": {
+    "name": "Draven - Glorious Executioner",
+    "riftbound_id": "sfd-185-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Fury",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Draven"
+    ]
+  },
+  "RAD-141": null,
+  "OGN-310": {
+    "name": "Sett - The Boss (Overnumbered)",
+    "riftbound_id": "ogn-310-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Body",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Sett"
+    ]
+  },
+  "SFD-186": {
+    "name": "Spinning Axe",
+    "riftbound_id": "sfd-186-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Draven",
+      "Equipment"
+    ]
+  },
+  "RAD-014": null,
+  "RAD-017": null,
+  "RAD-001": null,
+  "RAD-096": null,
+  "RAD-172": null,
+  "RAD-142": null,
+  "RAD-045": null,
+  "OGN-220": {
+    "name": "Facebreaker",
+    "riftbound_id": "ogn-220-298",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-088": null,
+  "RAD-022": null,
+  "RAD-031": null,
+  "RAD-148": null,
+  "UNL-213": {
+    "name": "Gardens of Becoming",
+    "riftbound_id": "unl-213-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-140": {
+    "name": "Herald of Scales",
+    "riftbound_id": "ogn-140-298",
+    "attributes": {
+      "energy": 4,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Mount Targon"
+    ]
+  },
+  "VEN-048": {
+    "name": "Cloud Drake",
+    "riftbound_id": "ven-048-166",
+    "attributes": {
+      "energy": 6,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Demacia"
+    ]
+  },
+  "UNL-104": {
+    "name": "Gentle Gemdragon",
+    "riftbound_id": "unl-104-219",
+    "attributes": {
+      "energy": 8,
+      "might": 8,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Mount Targon"
+    ]
+  },
+  "SFD-106": {
+    "name": "Show of Strength",
+    "riftbound_id": "sfd-106-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-259": {
+    "name": "Yasuo - Unforgiven",
+    "riftbound_id": "ogn-259-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Calm",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Yasuo"
+    ]
+  },
+  "OGN-205": {
+    "name": "Yasuo - Windrider",
+    "riftbound_id": "ogn-205-298",
+    "attributes": {
+      "energy": 5,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Epic",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Yasuo",
+      "Ionia"
+    ]
+  },
+  "VEN-150": {
+    "name": "Acceleration Gate",
+    "riftbound_id": "ven-150-166",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Mind",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Jayce"
+    ]
+  },
+  "RAD-033": null,
+  "OGN-260": {
+    "name": "Last Breath",
+    "riftbound_id": "ogn-260-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Yasuo"
+    ]
+  },
+  "RAD-119": null,
+  "SFD-031": {
+    "name": "Desert's Call",
+    "riftbound_id": "sfd-031-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-124": null,
+  "OGN-300": {
+    "name": "Volibear - Relentless Storm (Overnumbered)",
+    "riftbound_id": "ogn-300-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Fury",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Volibear"
+    ]
+  },
+  "UNL-093": {
+    "name": "Dragonsoul Sage",
+    "riftbound_id": "unl-093-219",
+    "attributes": {
+      "energy": 2,
+      "might": 1,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Ionia"
+    ]
+  },
+  "OGN-041": {
+    "name": "Volibear - Furious",
+    "riftbound_id": "ogn-041-298",
+    "attributes": {
+      "energy": 10,
+      "might": 9,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Epic",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Volibear",
+      "Freljord"
+    ]
+  },
+  "OGN-001": {
+    "name": "Blazing Scorcher",
+    "riftbound_id": "ogn-001-298",
+    "attributes": {
+      "energy": 5,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Noxus"
+    ]
+  },
+  "SFD-094": {
+    "name": "Direwing",
+    "riftbound_id": "sfd-094-221",
+    "attributes": {
+      "energy": 7,
+      "might": 7,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Demacia"
+    ]
+  },
+  "OGN-131": {
+    "name": "Dune Drake",
+    "riftbound_id": "ogn-131-298",
+    "attributes": {
+      "energy": 5,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Shurima"
+    ]
+  },
+  "OGN-038": {
+    "name": "Kadregrin the Infernal",
+    "riftbound_id": "ogn-038-298",
+    "attributes": {
+      "energy": 9,
+      "might": 9,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Demacia"
+    ]
+  },
+  "RAD-145": null,
+  "RAD-042": null,
+  "RAD-024": null,
+  "RAD-146": null,
+  "SFD-044": {
+    "name": "Legion Quartermaster",
+    "riftbound_id": "sfd-044-221",
+    "attributes": {
+      "energy": 3,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Trifarian",
+      "Noxus"
+    ]
+  },
+  "UNL-124": {
+    "name": "Isolate",
+    "riftbound_id": "unl-124-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-025": {
+    "name": "Rengar - Pouncing",
+    "riftbound_id": "sfd-025-221",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Cat",
+      "Rengar",
+      "Ixtal"
+    ]
+  },
+  "UNL-140": {
+    "name": "Conscription",
+    "riftbound_id": "unl-140-219",
+    "attributes": {
+      "energy": 5,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-306": {
+    "name": "Leona - Radiant Dawn (Overnumbered)",
+    "riftbound_id": "ogn-306-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Calm",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Leona"
+    ]
+  },
+  "RAD-137": null,
+  "OGN-262": {
+    "name": "Zenith Blade",
+    "riftbound_id": "ogn-262-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Leona"
+    ]
+  },
+  "OGN-187": {
+    "name": "Whirlwind",
+    "riftbound_id": "ogn-187-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-065": null,
+  "RAD-047": null,
+  "RAD-127": null,
+  "RAD-134": null,
+  "OGN-127": {
+    "name": "Cannon Barrage",
+    "riftbound_id": "ogn-127-298",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-030": {
+    "name": "Serene Ascetic",
+    "riftbound_id": "ven-030-166",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Ionia"
+    ]
+  },
+  "OGN-303": {
+    "name": "Ahri - Nine-Tailed Fox (Overnumbered)",
+    "riftbound_id": "ogn-303-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Calm",
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Ahri"
+    ]
+  },
+  "VEN-141": {
+    "name": "Butcher of the Sands",
+    "riftbound_id": "ven-141-166",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Fury",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Renekton"
+    ]
+  },
+  "VEN-019": {
+    "name": "Renekton, Rage Fueled",
+    "riftbound_id": "ven-019-166",
+    "attributes": {
+      "energy": 6,
+      "might": 6,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Shurima",
+      "Renekton"
+    ]
+  },
+  "OGN-031": {
+    "name": "Raging Firebrand",
+    "riftbound_id": "ogn-031-298",
+    "attributes": {
+      "energy": 6,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Mount Targon"
+    ]
+  },
+  "VEN-006": {
+    "name": "Oasis Raider",
+    "riftbound_id": "ven-006-166",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "VEN-001": {
+    "name": "Baccai Sandspinner",
+    "riftbound_id": "ven-001-166",
+    "attributes": {
+      "energy": 6,
+      "might": 6,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "VEN-005": {
+    "name": "Forsaken Baccai",
+    "riftbound_id": "ven-005-166",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "VEN-016": {
+    "name": "Eclipse Dragon",
+    "riftbound_id": "ven-016-166",
+    "attributes": {
+      "energy": 8,
+      "might": 8,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Mount Targon"
+    ]
+  },
+  "VEN-142": {
+    "name": "Dominus",
+    "riftbound_id": "ven-142-166",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Renekton"
+    ]
+  },
+  "UNL-096": {
+    "name": "Hunter's Machete",
+    "riftbound_id": "unl-096-219",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "OGN-286": {
+    "name": "Reckoner's Arena",
+    "riftbound_id": "ogn-286-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-172": {
+    "name": "Sacred Shears",
+    "riftbound_id": "sfd-172-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "UNL-094": {
+    "name": "Gemhand Hunter",
+    "riftbound_id": "unl-094-219",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Yordle",
+      "Mount Targon"
+    ]
+  },
+  "UNL-040": {
+    "name": "Wuju Apprentice",
+    "riftbound_id": "unl-040-219",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Ionia"
+    ]
+  },
+  "UNL-034": {
+    "name": "Herald of Spring",
+    "riftbound_id": "unl-034-219",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Ionia"
+    ]
+  },
+  "UNL-100": {
+    "name": "Voracious Gromp",
+    "riftbound_id": "unl-100-219",
+    "attributes": {
+      "energy": 5,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Freljord"
+    ]
+  },
+  "UNL-091": {
+    "name": "Concentrate",
+    "riftbound_id": "unl-091-219",
+    "attributes": {
+      "energy": 5,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-009": {
+    "name": "Serrated Dirk",
+    "riftbound_id": "sfd-009-221",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "UNL-059": {
+    "name": "Master Yi - Unstoppable",
+    "riftbound_id": "unl-059-219",
+    "attributes": {
+      "energy": 12,
+      "might": 12,
+      "power": 3
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Epic",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Master Yi",
+      "Ionia"
+    ]
+  },
+  "UNL-187": {
+    "name": "Vi - Piltover Enforcer",
+    "riftbound_id": "unl-187-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Fury",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Vi"
+    ]
+  },
+  "SFD-004": {
+    "name": "Bushwhack",
+    "riftbound_id": "sfd-004-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-170": {
+    "name": "Morbid Return",
+    "riftbound_id": "ogn-170-298",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-131": {
+    "name": "Ancient Warmonger",
+    "riftbound_id": "sfd-131-221",
+    "attributes": {
+      "energy": 5,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Spirit",
+      "Noxus"
+    ]
+  },
+  "RAD-111": null,
+  "RAD-016": null,
+  "OGN-200": {
+    "name": "Twisted Fate - Gambler",
+    "riftbound_id": "ogn-200-298",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Twisted Fate",
+      "Bilgewater"
+    ]
+  },
+  "OGN-225": {
+    "name": "Solari Chief",
+    "riftbound_id": "ogn-225-298",
+    "attributes": {
+      "energy": 5,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Mount Targon"
+    ]
+  },
+  "OGN-190": {
+    "name": "Kog'Maw - Caustic",
+    "riftbound_id": "ogn-190-298",
+    "attributes": {
+      "energy": 3,
+      "might": 1,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Kog'Maw",
+      "The Void"
+    ]
+  },
+  "VEN-054": {
+    "name": "Questionable Tome",
+    "riftbound_id": "ven-054-166",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-240": {
+    "name": "Sett - Kingpin",
+    "riftbound_id": "ogn-240-298",
+    "attributes": {
+      "energy": 4,
+      "might": 5,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Sett",
+      "Ionia"
+    ]
+  },
+  "OGN-149": {
+    "name": "Carnivorous Snapvine",
+    "riftbound_id": "ogn-149-298",
+    "attributes": {
+      "energy": 5,
+      "might": 6,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Shadow Isles"
+    ]
+  },
+  "OGN-233": {
+    "name": "Grand Strategem",
+    "riftbound_id": "ogn-233-298",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": 3
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-117": {
+    "name": "Arachnoid Horror",
+    "riftbound_id": "unl-117-219",
+    "attributes": {
+      "energy": 6,
+      "might": 6,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Shadow Isles",
+      "Spider"
+    ]
+  },
+  "OGN-270": {
+    "name": "Showstopper",
+    "riftbound_id": "ogn-270-298",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Body",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Sett"
+    ]
+  },
+  "OGN-250": {
+    "name": "Stormbringer",
+    "riftbound_id": "ogn-250-298",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Volibear"
+    ]
+  },
+  "OGN-239": {
+    "name": "Machine Evangel",
+    "riftbound_id": "ogn-239-298",
+    "attributes": {
+      "energy": 5,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Piltover"
+    ]
+  },
+  "RAD-049": null,
+  "RAD-122": null,
+  "RAD-048": null,
+  "UNL-077": {
+    "name": "Soul Shepherd",
+    "riftbound_id": "unl-077-219",
+    "attributes": {
+      "energy": 5,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Shadow Isles"
+    ]
+  },
+  "UNL-217": {
+    "name": "Trapping Grounds",
+    "riftbound_id": "unl-217-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-168": null,
+  "UNL-013": {
+    "name": "Lotus Trap",
+    "riftbound_id": "unl-013-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-107": {
+    "name": "Stare Down",
+    "riftbound_id": "unl-107-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-256": {
+    "name": "Fox-Fire",
+    "riftbound_id": "ogn-256-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Ahri"
+    ]
+  },
+  "RAD-120": null,
+  "SFD-201": {
+    "name": "Renata Glasc - Chem-Baroness",
+    "riftbound_id": "sfd-201-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Mind",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Renata Glasc"
+    ]
+  },
+  "SFD-202": {
+    "name": "Hostile Takeover",
+    "riftbound_id": "sfd-202-221",
+    "attributes": {
+      "energy": 5,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Mind",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Renata Glasc"
+    ]
+  },
+  "VEN-032": {
+    "name": "Frostcoat Mother",
+    "riftbound_id": "ven-032-166",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Dog",
+      "Freljord"
+    ]
+  },
+  "SFD-126": {
+    "name": "Loyal Pup",
+    "riftbound_id": "sfd-126-221",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Dog",
+      "Bandle City"
+    ]
+  },
+  "VEN-051": {
+    "name": "Iterative Design",
+    "riftbound_id": "ven-051-166",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-152": {
+    "name": "Mistfall",
+    "riftbound_id": "ogn-152-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-239": {
+    "name": "Soraka - Wanderer (Signature)",
+    "riftbound_id": "sfd-239*-221",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Showcase",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Soraka",
+      "Mount Targon"
+    ]
+  },
+  "OGS-010": {
+    "name": "Annie - Stubborn",
+    "riftbound_id": "ogs-010-024",
+    "attributes": {
+      "energy": 4,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Annie",
+      "Noxus"
+    ]
+  },
+  "UNL-186": {
+    "name": "Death from Below",
+    "riftbound_id": "unl-186-219",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Pyke"
+    ]
+  },
+  "UNL-216": {
+    "name": "The Academy",
+    "riftbound_id": "unl-216-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-090": {
+    "name": "The Zero Drive",
+    "riftbound_id": "sfd-090-221",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "RAD-078": null,
+  "RAD-140": null,
+  "VEN-089": {
+    "name": "Wild Claw",
+    "riftbound_id": "ven-089-166",
+    "attributes": {
+      "energy": 7,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-049": {
+    "name": "Honeyfruit",
+    "riftbound_id": "unl-049-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-124": {
+    "name": "Arena Bar",
+    "riftbound_id": "ogn-124-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-089": null,
+  "RAD-135": null,
+  "VEN-137": {
+    "name": "Shady Spectacles",
+    "riftbound_id": "ven-137-166",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "OGN-293": {
+    "name": "The Grand Plaza",
+    "riftbound_id": "ogn-293-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-091": {
+    "name": "Corrupted Dragon",
+    "riftbound_id": "ven-091-166",
+    "attributes": {
+      "energy": 10,
+      "might": 10,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Shadow Isles"
+    ]
+  },
+  "UNL-188": {
+    "name": "Hextech Gauntlets",
+    "riftbound_id": "unl-188-219",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Vi",
+      "Equipment"
+    ]
+  },
+  "OGN-171": {
+    "name": "Mystic Poro",
+    "riftbound_id": "ogn-171-298",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Poro"
+    ]
+  },
+  "RAD-125": null,
+  "SFD-015": {
+    "name": "Perched Grimwyrm",
+    "riftbound_id": "sfd-015-221",
+    "attributes": {
+      "energy": 4,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Dragon",
+      "Shadow Isles"
+    ]
+  },
+  "SFD-101": {
+    "name": "Fae Dragon",
+    "riftbound_id": "sfd-101-221",
+    "attributes": {
+      "energy": 7,
+      "might": 7,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Fae",
+      "Dragon",
+      "Bandle City"
+    ]
+  },
+  "VEN-050": {
+    "name": "Grumpy Rockbear",
+    "riftbound_id": "ven-050-166",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "OGN-011": {
+    "name": "Magma Wurm",
+    "riftbound_id": "ogn-011-298",
+    "attributes": {
+      "energy": 8,
+      "might": 8,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Freljord"
+    ]
+  },
+  "OGN-054": {
+    "name": "Sunlit Guardian",
+    "riftbound_id": "ogn-054-298",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "RAD-115": null,
+  "RAD-027": null,
+  "OGN-034": {
+    "name": "Tryndamere - Barbarian",
+    "riftbound_id": "ogn-034-298",
+    "attributes": {
+      "energy": 7,
+      "might": 8,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Tryndamere",
+      "Freljord"
+    ]
+  },
+  "SFD-034": {
+    "name": "Feral Strength",
+    "riftbound_id": "sfd-034-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-011": null,
+  "OGN-017": {
+    "name": "Iron Ballista",
+    "riftbound_id": "ogn-017-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-074": null,
+  "UNL-047": {
+    "name": "Mosstomper",
+    "riftbound_id": "unl-047-219",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Dog",
+      "Ixtal"
+    ]
+  },
+  "SFD-179": {
+    "name": "Corina Veraza",
+    "riftbound_id": "sfd-179-221",
+    "attributes": {
+      "energy": 7,
+      "might": 6,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Zaun"
+    ]
+  },
+  "OGN-142": {
+    "name": "Mountain Drake",
+    "riftbound_id": "ogn-142-298",
+    "attributes": {
+      "energy": 9,
+      "might": 10,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Dragon"
+    ]
+  },
+  "SFD-245": {
+    "name": "Jax - Grandmaster At Arms (Overnumbered)",
+    "riftbound_id": "sfd-245-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": null,
+      "rarity": "Showcase",
+      "domain": [
+        "Calm",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Jax"
+    ]
+  },
+  "UNL-102": {
+    "name": "Crowd Favorite",
+    "riftbound_id": "unl-102-219",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Noxus"
+    ]
+  },
+  "SFD-041": {
+    "name": "Apprentice Smith",
+    "riftbound_id": "sfd-041-221",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Freljord"
+    ]
+  },
+  "SFD-099": {
+    "name": "Veteran Poro",
+    "riftbound_id": "sfd-099-221",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Poro",
+      "Freljord"
+    ]
+  },
+  "SFD-224": {
+    "name": "Aphelios - Exalted (Signature)",
+    "riftbound_id": "sfd-224*-221",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Showcase",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Aphelios",
+      "Mount Targon"
+    ]
+  },
+  "SFD-108": {
+    "name": "Warmog's Armor",
+    "riftbound_id": "sfd-108-221",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "SFD-092": {
+    "name": "Combat Chef",
+    "riftbound_id": "sfd-092-221",
+    "attributes": {
+      "energy": 5,
+      "might": 5,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Demacia"
+    ]
+  },
+  "RAD-062": null,
+  "SFD-194": {
+    "name": "Counter Strike",
+    "riftbound_id": "sfd-194-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Calm",
+        "Body"
+      ]
+    },
+    "tags": [
+      "Jax"
+    ]
+  },
+  "UNL-115": {
+    "name": "Nilah - Joyful Ascetic",
+    "riftbound_id": "unl-115-219",
+    "attributes": {
+      "energy": 3,
+      "might": 4,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Nilah",
+      "Kathkan",
+      "Demon"
+    ]
+  },
+  "OGN-180": {
+    "name": "Fading Memories",
+    "riftbound_id": "ogn-180-298",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-168": {
+    "name": "Fight or Flight",
+    "riftbound_id": "ogn-168-298",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": []
+  },
+  "OGS-018": {
+    "name": "Tibbers",
+    "riftbound_id": "ogs-018-024",
+    "attributes": {
+      "energy": 8,
+      "might": 7,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Signature",
+      "rarity": "Epic",
+      "domain": [
+        "Fury",
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Annie"
+    ]
+  },
+  "OGN-276": {
+    "name": "Aspirant's Climb",
+    "riftbound_id": "ogn-276-298",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "OGS-021": {
+    "name": "Lux - Lady of Luminosity (Starter)",
+    "riftbound_id": "ogs-021-024",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Legend",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Mind",
+        "Order"
+      ]
+    },
+    "tags": [
+      "Lux"
+    ]
+  },
+  "OGS-014": {
+    "name": "Lux - Crownguard",
+    "riftbound_id": "ogs-014-024",
+    "attributes": {
+      "energy": 4,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Epic",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Lux",
+      "Demacia"
+    ]
+  },
+  "OGS-015": {
+    "name": "Recruit the Vanguard",
+    "riftbound_id": "ogs-015-024",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-110": {
+    "name": "Ekko - Recurrent",
+    "riftbound_id": "ogn-110-298",
+    "attributes": {
+      "energy": 5,
+      "might": 5,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Ekko",
+      "Zaun"
+    ]
+  },
+  "OGS-012": {
+    "name": "Blast of Power",
+    "riftbound_id": "ogs-012-024",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-080": {
+    "name": "Mystic Reversal",
+    "riftbound_id": "ogn-080-298",
+    "attributes": {
+      "energy": 4,
+      "might": null,
+      "power": 3
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Epic",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "OGN-235": {
+    "name": "Karma - Channeler",
+    "riftbound_id": "ogn-235-298",
+    "attributes": {
+      "energy": 6,
+      "might": 6,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Karma",
+      "Ionia"
+    ]
+  },
+  "SFD-024": {
+    "name": "Rell - Magnetic",
+    "riftbound_id": "sfd-024-221",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": [
+      "Rell",
+      "Noxus"
+    ]
+  },
+  "SFD-211": {
+    "name": "Marai Spire",
+    "riftbound_id": "sfd-211-221",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "SFD-151": {
+    "name": "Bonds of Strength",
+    "riftbound_id": "sfd-151-221",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-031": {
+    "name": "Combat Experience",
+    "riftbound_id": "unl-031-219",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-064": {
+    "name": "Plaza Guardian",
+    "riftbound_id": "ven-064-166",
+    "attributes": {
+      "energy": 10,
+      "might": 8,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Mech",
+      "Piltover"
+    ]
+  },
+  "VEN-161": {
+    "name": "Piltovan Forge",
+    "riftbound_id": "ven-161-166",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-109": {
+    "name": "Blood Rose",
+    "riftbound_id": "unl-109-219",
+    "attributes": {
+      "energy": 1,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "UNL-110": {
+    "name": "Clash of Giants",
+    "riftbound_id": "unl-110-219",
+    "attributes": {
+      "energy": 6,
+      "might": null,
+      "power": 2
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-039": null,
+  "SFD-086": {
+    "name": "World Atlas",
+    "riftbound_id": "sfd-086-221",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Equipment"
+    ]
+  },
+  "SFD-160": {
+    "name": "Zaun Punk",
+    "riftbound_id": "sfd-160-221",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Zaun"
+    ]
+  },
+  "VEN-010": {
+    "name": "Consuming Curse",
+    "riftbound_id": "ven-010-166",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Fury"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-037": null,
+  "UNL-154": {
+    "name": "Crimson Pigeons",
+    "riftbound_id": "unl-154-219",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Bird",
+      "Noxus"
+    ]
+  },
+  "OGN-222": {
+    "name": "Noxian Drummer",
+    "riftbound_id": "ogn-222-298",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Trifarian",
+      "Noxus"
+    ]
+  },
+  "OGN-206": {
+    "name": "Back to Back",
+    "riftbound_id": "ogn-206-298",
+    "attributes": {
+      "energy": 3,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-076": {
+    "name": "Repair Specialist",
+    "riftbound_id": "ven-076-166",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Zaun"
+    ]
+  },
+  "UNL-038": {
+    "name": "Skyward Strike",
+    "riftbound_id": "unl-038-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": 1
+    },
+    "classification": {
+      "type": "Spell",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": []
+  },
+  "RAD-055": null,
+  "OGN-111": {
+    "name": "Heimerdinger - Inventor",
+    "riftbound_id": "ogn-111-298",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Yordle",
+      "Heimerdinger",
+      "Piltover"
+    ]
+  },
+  "UNL-085": {
+    "name": "Sumpworks Map",
+    "riftbound_id": "unl-085-219",
+    "attributes": {
+      "energy": 2,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Gear",
+      "supertype": null,
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-041": {
+    "name": "Riven, Shattered",
+    "riftbound_id": "ven-041-166",
+    "attributes": {
+      "energy": 3,
+      "might": 3,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Calm"
+      ]
+    },
+    "tags": [
+      "Noxus",
+      "Riven"
+    ]
+  },
+  "OGN-210": {
+    "name": "Daring Poro",
+    "riftbound_id": "ogn-210-298",
+    "attributes": {
+      "energy": 2,
+      "might": 2,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Poro"
+    ]
+  },
+  "SFD-158": {
+    "name": "Sandshifter",
+    "riftbound_id": "sfd-158-221",
+    "attributes": {
+      "energy": 5,
+      "might": 6,
+      "power": 2
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Order"
+      ]
+    },
+    "tags": [
+      "Shurima"
+    ]
+  },
+  "UNL-211": {
+    "name": "Forgotten Library",
+    "riftbound_id": "unl-211-219",
+    "attributes": {
+      "energy": null,
+      "might": null,
+      "power": null
+    },
+    "classification": {
+      "type": "Battlefield",
+      "supertype": null,
+      "rarity": "Uncommon",
+      "domain": [
+        "Colorless"
+      ]
+    },
+    "tags": []
+  },
+  "VEN-063": {
+    "name": "Nasus, Guardian of Knowledge",
+    "riftbound_id": "ven-063-166",
+    "attributes": {
+      "energy": 5,
+      "might": 6,
+      "power": 1
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": "Champion",
+      "rarity": "Rare",
+      "domain": [
+        "Mind"
+      ]
+    },
+    "tags": [
+      "Dog",
+      "Shurima",
+      "Nasus"
+    ]
+  },
+  "UNL-127": {
+    "name": "Mister Root",
+    "riftbound_id": "unl-127-219",
+    "attributes": {
+      "energy": 2,
+      "might": 1,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Chaos"
+      ]
+    },
+    "tags": [
+      "Fae",
+      "Ionia"
+    ]
+  },
+  "SFD-100": {
+    "name": "Yordle Explorer",
+    "riftbound_id": "sfd-100-221",
+    "attributes": {
+      "energy": 4,
+      "might": 4,
+      "power": null
+    },
+    "classification": {
+      "type": "Unit",
+      "supertype": null,
+      "rarity": "Common",
+      "domain": [
+        "Body"
+      ]
+    },
+    "tags": [
+      "Yordle",
+      "Bandle City"
+    ]
   }
 }
