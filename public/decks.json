@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-31T12:12:40.388Z",
+  "scrapedAt": "2026-12-31T20:08:52.043Z",
   "relevance": 2,
   "deckCount": 3936,
   "decks": [
@@ -87,7 +87,7 @@
       "legendSlug": "diana-scorn-of-the-moon",
       "legendName": "Diana, Scorn of the Moon",
       "legendTileUrl": "https://riftdecks.com/img/cards/riftbound/UNL/unl-234-219_tile.png",
-      "price": 209.79,
+      "price": 207.13,
       "standing": 4,
       "totalPlayers": 1,
       "tournamentId": "21827",
@@ -106,7 +106,7 @@
       "legendSlug": "diana-scorn-of-the-moon",
       "legendName": "Diana, Scorn of the Moon",
       "legendTileUrl": "https://riftdecks.com/img/cards/riftbound/UNL/unl-234-219_tile.png",
-      "price": 201.71,
+      "price": 187.29,
       "standing": 1,
       "totalPlayers": 1,
       "tournamentId": "21825",
