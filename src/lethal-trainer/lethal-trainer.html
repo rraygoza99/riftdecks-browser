@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rift Lethal Trainer</title>
+<meta name="claude:search" content="A Riftbound card game puzzle trainer. Each puzzle deals a random board of real Riftbound units and spells; you tap units to move them onto battlefields and cast spells on targets, then lock in your turn. A solver checks every legal line and tells you whether you found the win or the best score, with the combat math. Like chess tactics puzzles or Magic lethal puzzles, on a dark play mat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Game table: one night play-mat palette in every theme. Teal felt, ice-blue for you, coral for the opponent, gold for "do this". */
+:root{color-scheme:dark;--mat:#0f2a2e;--mat2:#143539;--well:#0b2124;--line:#2a5157;--ink:#eaf4f2;--mut:#9bbcb8;--you:#8fd6ff;--foe:#ff7a66;--gold:#ffd15c;--ok:#7be0a0;--bad:#ff8f80;
+--disp:"Cinzel",Georgia,serif;--num:"Oswald","Arial Narrow",sans-serif;--body:"Inter",system-ui,sans-serif;--cw:clamp(86px,23vw,118px)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--mat)}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--mat2),var(--mat) 70%) fixed,var(--mat);color:var(--ink);font:16px/1.5 var(--body);overflow-x:clip;padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding-block:18px 10px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+h1{font:700 clamp(30px,5vw,44px)/1.05 var(--disp);margin:0;letter-spacing:.01em}
+.sub{color:var(--mut);font-size:14px;margin:4px 0 0}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:flex;background:var(--well);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:0 16px;min-height:38px;border-radius:999px;font-weight:600;font-size:14px;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--mat)}
+.tog{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);min-height:44px}
+.tog input{width:20px;height:20px;accent-color:var(--gold)}
+.stats{display:flex;gap:14px;font-size:13px;color:var(--mut)}
+.stats b{color:var(--ink);font:600 15px var(--num)}
+</style>
+<header class="w">
+  <div><h1>Lethal Trainer</h1><p class="sub">One turn. Find the win, or the best turn when there isn't one.</p></div>
+  <div class="ctl">
+    <div class="seg" role="group" aria-label="Difficulty"><button id="d-easy" data-diff="easy">Easy</button><button id="d-medium" data-diff="medium">Medium</button><button id="d-hard" data-diff="hard">Hard</button><button id="d-expert" data-diff="expert">Expert</button></div>
+    <label class="tog" for="assist"><input type="checkbox" id="assist">Show combat math</label>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<style>
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;padding-block:8px 14px}
+.sd{display:flex;align-items:center;gap:10px}
+.sd.foe{justify-content:flex-end}
+.sd .pt{font:600 34px/1 var(--num)}
+.sd.me .pt{color:var(--you)}.sd.foe .pt{color:var(--foe)}
+.sd .lb{font-size:13px;color:var(--mut);line-height:1.2}
+.trk{display:flex;gap:3px}
+.trk i{width:clamp(8px,2.2vw,16px);height:8px;border-radius:2px;background:var(--line)}
+.me .trk i.on{background:var(--you)}.foe .trk i.on{background:var(--foe)}
+.trk i.g{box-shadow:inset 0 0 0 2px var(--gold)}
+.pid{text-align:center;font-size:13px;color:var(--mut)}
+.pid b{display:block;font:500 14px var(--num);color:var(--ink);letter-spacing:.04em}
+.dm{color:var(--ink);font-weight:600;white-space:nowrap}.dm i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 2px;vertical-align:-1px}
+@media(max-width:520px){.trk{display:none}}
+</style>
+<section class="w score" id="score" aria-label="Score"></section>
+
+<style>
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.fields{grid-template-columns:minmax(0,1fr)}}
+.bf{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.12));border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:10px;transition:box-shadow .15s,border-color .15s;overflow:hidden}
+.bf::after{content:attr(data-l);position:absolute;right:10px;bottom:-24px;font:700 150px/1 var(--disp);color:rgba(255,255,255,.035);pointer-events:none}
+.bf.drop,.base.drop{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset,0 0 24px rgba(255,209,92,.18);cursor:pointer}
+.bh{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bn{display:flex;align-items:baseline;gap:8px}
+.bn b{font:700 26px/1 var(--disp);color:var(--gold)}
+.bn span{font:600 18px/1.1 var(--disp)}
+.cc{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.cc.me{background:rgba(143,214,255,.15);color:var(--you)}.cc.opp{background:rgba(255,122,102,.15);color:var(--foe)}.cc.none{background:var(--well);color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:8px;min-height:calc(var(--cw)*1.4)}
+.row.atk{padding-top:10px;border-top:1px dashed var(--line)}
+.lbl{font-size:13px;color:var(--mut);width:100%}
+.empty{font-size:14px;color:var(--mut);align-self:center}
+.fc{font-size:14px;background:var(--well);border-radius:10px;padding:8px 10px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.fc .v{font-weight:600}.fc .v.ok{color:var(--ok)}.fc .v.no{color:var(--bad)}
+.fc .n{font-family:var(--num);font-size:15px}
+.hint{position:absolute;inset:auto 12px 12px auto;font-size:13px;font-weight:600;color:var(--gold);pointer-events:none}
+</style>
+<style>
+.opz{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px;padding:10px 12px;border:1px dashed rgba(255,122,102,.55);border-radius:14px;background:rgba(255,122,102,.06)}
+.opz .card{--cw:64px}.opz .card .nm,.opz .card .mt{display:none}
+.opz .tx{flex:1 1 240px;font-size:14px;line-height:1.4;color:var(--mut)}
+.opz .tx b{color:var(--ink);font-size:15px}.opz .tx .cost{margin:2px 0}
+</style>
+<section class="w"><div class="opz" id="opz" hidden></div><div class="fields" id="fields"></div></section>
+
+<style>
+.card{position:relative;width:var(--cw);aspect-ratio:5/7;max-width:100%;border-radius:10px;border:0;padding:0;background:var(--dom);box-shadow:0 6px 14px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;text-align:left;transition:transform .15s,box-shadow .15s,filter .15s;flex:none}
+.card::before{content:"";position:absolute;inset:3px;border-radius:8px;border:1px solid rgba(255,255,255,.35);pointer-events:none;z-index:3}
+.art{position:relative;flex:1;background:radial-gradient(circle at 50% 38%,rgba(255,255,255,.35),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.18),rgba(0,0,0,.45));display:grid;place-items:center;overflow:hidden}
+.art .gl{font:700 calc(var(--cw)*.34)/1 var(--disp);color:rgba(255,255,255,.85);text-shadow:0 2px 0 rgba(0,0,0,.3)}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.real .art{position:absolute;inset:0}
+.card.real .nm,.card.real .gl{display:none}
+.nm{position:relative;z-index:2;background:rgba(8,20,22,.82);padding:5px 7px 6px;font-weight:600;font-size:13px;line-height:1.15;color:#fff}
+.nm small{display:block;font-weight:500;font-size:13px;color:#cfe3e0;line-height:1.2}
+.mt{position:absolute;z-index:4;top:6px;left:6px;min-width:30px;height:30px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font:600 18px/1 var(--num);background:#0d1c1e;color:#fff;border:2px solid var(--dom)}
+.mt.up{background:var(--gold);color:#1b1400;border-color:#1b1400}
+.chips{position:absolute;z-index:4;top:6px;right:6px;display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.chips span{font-size:13px;line-height:1;font-weight:600;padding:3px 5px;border-radius:5px;background:rgba(8,20,22,.88);color:#fff;white-space:nowrap}
+.card.foe{outline:2px solid rgba(255,122,102,.55);outline-offset:-2px}
+.card.exh{transform:rotate(-8deg) scale(.94);filter:grayscale(.75) brightness(.7)}
+.card.exh::after{content:"Exhausted";position:absolute;z-index:5;left:0;right:0;top:42%;text-align:center;font-size:13px;font-weight:600;background:rgba(0,0,0,.65);padding:3px 0;color:#fff}
+.card.mv{box-shadow:0 0 0 2px var(--you),0 8px 18px rgba(0,0,0,.4)}
+.tags{position:absolute;z-index:4;left:6px;right:6px;bottom:46px;display:flex;flex-wrap:wrap;gap:3px}
+.tags span{font-size:13px;line-height:1;font-weight:600;padding:3px 5px;border-radius:5px;background:var(--gold);color:#1b1400}
+.tags .fr{background:var(--you);color:#05202e}
+.card.sel{transform:translateY(-6px);box-shadow:0 0 0 3px var(--gold),0 14px 26px rgba(0,0,0,.5)}
+.card.tg{box-shadow:0 0 0 3px var(--gold),0 0 22px rgba(255,209,92,.45);animation:pulse 1.1s ease-in-out infinite}
+.card.gone{opacity:.35}
+@keyframes pulse{50%{box-shadow:0 0 0 3px var(--gold),0 0 4px rgba(255,209,92,.2)}}
+</style>
+
+<style>
+.base{margin-top:14px;border:1px solid var(--line);border-radius:18px;padding:12px;background:var(--well);display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,border-color .15s}
+.zh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.zh h2{font:700 20px/1.1 var(--disp);margin:0}
+.zh span{font-size:13px;color:var(--mut)}
+</style>
+<section class="w"><div class="base" id="base" data-z="base"><div class="zh"><h2>Your base</h2><span>Tap a unit, then tap where it should go</span></div><div class="row" id="baseRow"></div></div></section>
+
+<style>
+.hand{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.res{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mut);align-items:center}
+.res .pip{display:inline-flex;gap:4px;vertical-align:middle;margin-left:6px}
+.res .pip i{width:16px;height:16px;border-radius:50%;border:2px solid var(--gold)}
+.res .pip i.u{background:var(--gold)}.res .pip i.x{background:var(--bad);border-color:var(--bad)}
+.res .pw i{border-radius:3px;transform:rotate(45deg) scale(.85);border-color:var(--you)}.res .pw i.u{background:var(--you)}
+.spells{display:flex;flex-wrap:wrap;gap:12px}
+.spell{width:min(100%,260px);display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;text-align:left;background:var(--mat2);border:1px solid var(--line);border-radius:12px;padding:8px;min-height:44px;transition:box-shadow .15s,opacity .15s}
+.spell .card{--cw:72px;box-shadow:none}
+.spell .card .nm,.spell .card .mt{display:none}
+.spell .tx{display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:1.35;color:var(--mut)}
+.spell .tx b{font-size:15px;color:var(--ink)}
+.cost{display:flex;gap:6px;font:500 14px var(--num);color:var(--gold)}
+.cost .p{color:var(--you)}
+.spell.sel{box-shadow:0 0 0 3px var(--gold)}
+.spell.cast{border-color:var(--gold);background:rgba(255,209,92,.08)}
+.spell .on{font-weight:600;color:var(--gold);font-size:13px}
+</style>
+<section class="w hand" id="handZone"><div class="zh"><h2 style="font:700 20px/1.1 var(--disp);margin:0">Your hand</h2><div class="res" id="res"></div></div><div class="spells" id="hand"></div></section>
+
+<style>
+.rules{margin-top:22px;border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:14px}
+.rules summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:44px;display:flex;align-items:center}
+.rules ul{padding-left:20px;margin:6px 0}.rules li{margin:5px 0}
+.rules b{color:var(--ink)}
+.fine{font-size:13px;color:var(--mut);margin:12px 0 0}
+</style>
+<section class="w rules">
+<details><summary>Rules this trainer uses</summary><ul>
+<li>First to <b>8 points</b> wins. You score <b>1 point for each battlefield you conquer</b> this turn. Hold points for battlefields you controlled at the start of your turn are already counted.</li>
+<li><b>Final point rule:</b> if your 8th point would come from a conquest, you must also have scored at every other battlefield this turn. Otherwise you draw a card instead and stay on 7.</li>
+<li>Moving exhausts a unit, so each unit moves once. From base a unit goes to either battlefield. <b>Ganking</b> lets a unit move from one battlefield to the other. Exhausted units can't move.</li>
+<li>Moving onto a battlefield with no enemy units conquers it. Otherwise both sides deal damage at the same time. Damage is pooled and assigned lethal-first, so you clear the defenders when your total damage is at least their total remaining health.</li>
+<li><b>Assault</b> adds Might while attacking, <b>Shield</b> adds Might while defending, a stunned unit deals no combat damage. <b>Deflect</b> makes your spell cost 1 more Power to target that unit. Tank and Accelerate don't change who conquers, so they're shown but don't matter here.</li>
+<li>You conquer when every defender dies and one of your attackers survives. If both sides still have units, your attackers are recalled.</li>
+<li>Each side's cards come from one real deck identity: the two domains of a legend, shown under each score. All 15 domain pairs exist as Riftbound legends.</li>
+<li><b>Expert:</b> your opponent reveals one card from their domains and has the runes open to cast it. It goes off after you commit, in the showdown where it hurts you most: pumping a defender, or damaging, stunning, bouncing or killing one of your units, including one that moved onto an empty battlefield. Your turn is judged by its worst case.</li>
+<li>Simplifications: on Easy to Hard your opponent has no responses, units in your hand aren't modelled, your Power can pay for any domain, and spells only offer useful targets (damage on enemies, buffs on your units). Units come only from cards whose text the solver models exactly.</li>
+</ul></details>
+<p class="fine">Unofficial fan-made trainer. Card data from <a href="https://riftcodex.com" style="color:var(--you)">Riftcodex</a> when it can be reached; Riftbound and its card art belong to Riot Games. <span id="src"></span> <span id="artNote"></span></p>
+</section>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(8,22,24,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding-block:10px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .w{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ins{flex:1 1 320px;font-size:14px;line-height:1.4;color:var(--mut)}
+.ins b{color:var(--ink)}.ins em{color:var(--gold);font-style:normal;font-weight:600}
+.act{display:flex;gap:8px}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--mat2);font-weight:600}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.go{background:var(--gold);color:#1b1400;border-color:var(--gold)}
+.btn.nx{background:var(--you);color:#05202e;border-color:var(--you)}
+@media(max-width:600px){.bar .w{gap:8px}.ins{font-size:13px;flex-basis:100%}.act{width:100%}.act .btn{flex:1}body{padding-bottom:calc(170px + env(safe-area-inset-bottom,0px))}}
+</style>
+<div class="bar"><div class="w"><div class="ins" id="ins" aria-live="polite"></div><div class="act"><button class="btn" id="undo">Undo</button><button class="btn" id="reset">Reset</button><button class="btn go" id="lock">Lock in turn</button></div></div></div>
+
+<style>
+.ov{position:fixed;inset:0;z-index:30;background:rgba(3,10,11,.72);display:flex;align-items:flex-end;justify-content:center;padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px))}
+.sheet{width:min(760px,100%);max-height:88vh;overflow:auto;background:var(--mat2);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.5}}
+.vd{display:flex;gap:12px;align-items:center}
+.vd h2{font:700 clamp(26px,5vw,36px)/1.05 var(--disp);margin:0}
+.vd.ok h2{color:var(--ok)}.vd.no h2{color:var(--bad)}.vd.er h2{color:var(--gold)}
+.sheet p{margin:0}
+.bd{display:flex;flex-direction:column;gap:10px}
+.st{border-left:3px solid var(--line);padding:2px 0 2px 12px;font-size:15px}
+.st h3{font:600 17px/1.2 var(--disp);margin:0 0 4px}
+.st.w1{border-color:var(--ok)}.st.f1{border-color:var(--bad)}
+.n{font-family:var(--num);font-size:16px}
+.sol{background:var(--well);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.sol ol{margin:0;padding-left:20px}
+.sa{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+<style>
+.zoom{position:fixed;z-index:25;width:min(320px,calc(100vw - 24px));pointer-events:none;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6);overflow:hidden;background:var(--mat2);border:1px solid var(--line);opacity:0;transform:scale(.96);transition:opacity .12s,transform .12s}
+.zoom.on{opacity:1;transform:none}
+.zoom img{display:block;width:100%;aspect-ratio:744/1039;object-fit:cover;background:var(--well)}
+.zoom .zt{padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.45}
+.zoom .zh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.zoom .zh b{font:700 19px/1.15 var(--disp)}
+.zoom .zh small{display:block;font:500 14px var(--body);color:var(--mut)}
+.zoom .zm{font:600 28px/1 var(--num);color:var(--gold)}
+.zoom .zd{font-size:13px;color:var(--mut)}.zoom .zd i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.zoom .zx{white-space:pre-line;color:var(--ink)}
+.zoom .zx:empty{display:none}
+.zoom .zg{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px}
+.zoom .zf{font-size:13px;color:var(--gold);font-weight:600}
+.zoom .zf:empty{display:none}
+</style>
+<div class="zoom" id="zoom" hidden aria-hidden="true"></div>
+<div class="ov" id="ov" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="vh"></div></div>
+
+<script>
+{
+let UNITS=[{"n":"Bewitching Spirit","d":"Chaos","m":2,"k":{},"t":"When you play me, choose a player. They discard 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a771917dea98b137c3f4a13e4967dccf9ee445e5-744x1039.png"},{"n":"Evershade Stalker","d":"Chaos","m":3,"k":{},"t":"When you play me, discard 1, then draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d8fb687ecdb22d7497ac55a1be0db0ba33596b43-744x1039.png"},{"n":"Frisky Hunter","d":"Calm","m":3,"k":{},"t":"When you play me, play a 1 Might Bird unit token with [Deflect] here.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bf8978ca42fa50a60067e74364b3caf78b3e928-744x1039.png"},{"n":"Rengar - Unseen","d":"Fury","m":4,"k":{"accelerate":1,"assault":2,"deflect":1,"ganking":1},"t":"[Accelerate] / [Assault 2] / [Deflect] / [Ganking]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/80c7d1c62301dd6e3ced910156f3fdeb8d34a621-744x1039.png"},{"n":"Poppy - Paragon","d":"Body","m":5,"k":{"deflect":1},"t":"[Deflect] / When you play me, if an opponent's score is within 3 points of the Victory Score, ready me and gain 3 XP.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ef8a8434e1a4c4262dd97213741a4b126cb1449b-744x1039.png"},{"n":"Starhound","d":"Order","m":6,"k":{},"t":"When you play me, return a Bird, Cat, Dog, or Poro from your trash to your hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/085edeb9e6bbb0fb71ab902393eb48ea33a8addc-744x1039.png"},{"n":"Angler Beast","d":"Chaos","m":5,"k":{},"t":"When you play me, return all units with 2 Might or less to their owners' hands.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/68872e2119146768f8fa113376876fa64699297d-744x1039.png"},{"n":"Towering Combatant","d":"Body","m":3,"k":{"shield":2,"tank":1},"t":"[Shield 2] / [Tank]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2a2eefa9b85684489e97870145eb2f94b20b60ed-744x1039.png"},{"n":"Mutated Mouser","d":"Calm","m":1,"k":{"shield":2,"tank":1},"t":"[Shield 2] / [Tank]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/20276519677a4d1ebe230aaad7692588e1e8d046-744x1039.png"},{"n":"Ashe - Focused","d":"Order","m":4,"k":{},"t":"When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"},{"n":"Kinkou Initiate","d":"Body","m":3,"k":{},"t":"When you play me, draw 1 if your other units have total Might 5 or more.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/358c56479ff4a02df622827092265fe4e8373fc2-744x1039.png"},{"n":"Sprite Queen","d":"Mind","m":6,"k":{},"t":"When you play me or at the start of your Beginning Phase, play a ready 3 Might Sprite unit token with [Temporary] to your base.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/64b7debe0dd3d7b644f627eba562187bc45dd313-744x1039.png"},{"n":"Fate Weaver","d":"Mind","m":4,"k":{},"t":"When you play me, look at the top 4 cards of your Main Deck. You may reveal a spell with Energy cost 4 Energy or more from among them and draw it. Recycle the rest.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab713d332b48a7526585b0be3718fea9e9f93622-744x1039.png"},{"n":"Gentle Gemdragon","d":"Body","m":8,"k":{},"t":"When you play me or another Dragon, ready up to 2 runes.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65fcaff267b7f27cbda09ad23f2449188195d28e-744x1039.png"},{"n":"Stormclaw Ursine","d":"Body","m":6,"k":{"tank":1},"t":"[Tank] / When you play me, channel 1 rune exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/137e5a1faec1c8b26a5a0abc7802f6461cc725c8-744x1039.png"},{"n":"Blazing Scorcher","d":"Fury","m":5,"k":{"accelerate":1},"t":"[Accelerate]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15ed971e4029a92b362a81ccadf309fb81e40b81-744x1039.png"},{"n":"Vanguard Captain","d":"Order","m":3,"k":{},"t":"[Legion] — When you play me, play two 1 Might Recruit unit tokens here.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png"},{"n":"Pouty Poro","d":"Fury","m":2,"k":{"deflect":1},"t":"[Deflect]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"},{"n":"Stalwart Poro","d":"Calm","m":2,"k":{"shield":1},"t":"[Shield]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"},{"n":"Demacian Diplomat","d":"Body","m":2,"k":{},"t":"When you play me, gain 1 XP.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dabc873f161248d3c959932ee54b5cf550c471b9-744x1039.png"},{"n":"Scrutinizing Sergeant","d":"Order","m":6,"k":{},"t":"When you play me, gain 1 XP for each friendly unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18a034ba1f4eaf7204312ca68ffb413012f6cf6b-744x1039.png"},{"n":"Riptide Rex","d":"Mind","m":6,"k":{},"t":"When you play me, deal 6 to an enemy unit at a battlefield.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e09bf1fb6d72da31d415ea31ae7413fe7f02d650-744x1039.png"},{"n":"Walking Roost","d":"Chaos","m":6,"k":{"deflect":1},"t":"[Deflect] / When you play me, choose an opponent. They play a 1 Might Bird unit token with [Deflect].","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d9b344b4b29b2baab0a1dc2e16a6e946192edaf5-744x1039.png"},{"n":"Laurent Duelist","d":"Order","m":3,"k":{"assault":2},"t":"[Assault 2]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b3410a1d9ee175c4853453798bcd5f09d2e217c-744x1039.png"},{"n":"Annie - Stubborn","d":"Chaos","m":3,"k":{},"t":"When you play me, return a spell from your trash to your hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png"},{"n":"Sharkling","d":"Fury","m":1,"k":{"accelerate":1,"assault":4},"t":"[Accelerate] / [Assault 4]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f2aa213fe1e54d0d6f1507c7ed8829c8ba2bc610-744x1039.png"},{"n":"Daring Poro","d":"Order","m":2,"k":{"assault":1},"t":"[Assault]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"},{"n":"Navori Scout","d":"Calm","m":4,"k":{"deflect":1},"t":"[Deflect]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/038625518f5b46f5217d300d9dc9fbf507c4ae09-744x1039.png"},{"n":"Gem Jammer","d":"Fury","m":2,"k":{},"t":"When you play me, give a unit [Ganking] this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9f487e8a76e6e6b9f2e32de0c9c147be42f49e59-744x1039.png"},{"n":"Jayce - Man of Progress","d":"Mind","m":4,"k":{},"t":"When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than 7 Energy from hand this turn, ignoring its Energy cost.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/be6d6a608c5bee9d2012e24d9e6f6f1d1977a37a-744x1039.png"},{"n":"Tomb-Raider Barbara","d":"Calm","m":4,"k":{},"t":"When you play me, if you control 7 or more runes, choose an enemy gear. If it's [Empowered], disempower it. Otherwise, kill it.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"},{"n":"Keeper of Law","d":"Order","m":5,"k":{},"t":"I cost 2 Energy and 1 Order Power less if you control a battlefield with exactly two units there.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/42b965736c715293da57ec23472684506f49ba7f-744x1039.png"},{"n":"Jayce - Brilliant Inventor","d":"Mind","m":6,"k":{},"t":"When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/123e949085a63fdb6e1590ff0e519cab5758688b-744x1039.png"},{"n":"Patched Porobot","d":"Mind","m":2,"k":{},"t":"When you play me, if you control 3 or more other gear, draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"},{"n":"Profiteer","d":"Body","m":4,"k":{},"t":"When you play me, you may disempower something you control to empower a legend, unit, or gear.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/27955854d3f04ed95e87152f066f99671af2f9f1-744x1039.png"},{"n":"Plaza Guardian","d":"Mind","m":8,"k":{"deflect":1},"t":"I cost 1 Energy less for each gear you control. / [Deflect]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3fc86ed4d23604dbb3c7de211eb6a9c36bd9176d-744x1039.png"},{"n":"Shadowblade Lurker","d":"Chaos","m":5,"k":{},"t":"I cost 2 Energy less for each card with my name in your trash.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2874318b39f1dd9d1bf2ed21203795688b788413-744x1039.png"},{"n":"Jinx - Demolitionist","d":"Fury","m":4,"k":{"accelerate":1,"assault":2},"t":"[Accelerate] / [Assault 2] / When you play me, discard 2.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png"},{"n":"Cloud Drake","d":"Mind","m":5,"k":{},"t":"When you play me, draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cb0dbff1058e8c59fa041dd242aa9b43d92eae14-744x1039.png"},{"n":"Field Musicians","d":"Calm","m":3,"k":{},"t":"When you play me, give a unit +3 Might this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e880946b6c99023d9fb1e9aa7d23a0c673b0f6ac-744x1039.png"},{"n":"Horns of the Dragon","d":"Order","m":6,"k":{"tank":1},"t":"[Tank]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7b3cb9f4175e71bc8fb60e69c55a0ea3f26fe8f-744x1039.png"},{"n":"Solari Chief","d":"Order","m":4,"k":{},"t":"When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/02fd791fdaa7d1c63221655e889fb412de103ca2-744x1039.png"},{"n":"Peak Guardian","d":"Order","m":5,"k":{},"t":"When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bb56433bc032fd31a957923c43babc48b66db24c-744x1039.png"},{"n":"Vanguard Sergeant","d":"Order","m":4,"k":{},"t":"","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bcff5c718cfcff1c2466bf5e1a2a1ea9a9cf09b-744x1039.png"},{"n":"Trifarian Gloryseeker","d":"Order","m":2,"k":{},"t":"[Legion] — When you play me, buff me.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19ad6a0e743b56021b9651a2105034a488e172e8-744x1039.png"},{"n":"Petty Officer","d":"Order","m":5,"k":{"assault":1},"t":"[Assault]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/29e062c4a38c0be12056568a2f8563557e2611c6-744x1039.png"},{"n":"Spectral Matron","d":"Order","m":4,"k":{},"t":"When you play me, you may play a unit costing no more than 3 Energy and no more than 1 Power from your trash, ignoring its cost.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png"},{"n":"Faithful Manufactor","d":"Order","m":2,"k":{},"t":"When you play me, play a 1 Might Recruit unit token here.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png"},{"n":"Harnessed Dragon","d":"Order","m":6,"k":{},"t":"When you play me, kill an enemy unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png"},{"n":"Commander Ledros","d":"Order","m":8,"k":{"deflect":1,"ganking":1},"t":"As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by 1 Order Power for each killed this way. / [Deflect] / [Ganking]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1183be5effc6275f17da09b983feb36632752af4-744x1039.png"},{"n":"Albus Ferros","d":"Order","m":3,"k":{},"t":"When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec0be8d2a79196b689fccf9ee42ce8baa7e9c35e-744x1039.png"},{"n":"Shipyard Skulker","d":"Chaos","m":3,"k":{},"t":"","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/000634f32b897638760b82e5365961f6d85bc0cb-744x1039.png"},{"n":"Cemetery Attendant","d":"Chaos","m":3,"k":{},"t":"When you play me, return a unit from your trash to your hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bbbe6923105c53fc6b2a44430db940e009609b6-744x1039.png"},{"n":"Soulgorger","d":"Chaos","m":5,"k":{},"t":"When you play me, you may play a unit from your trash, ignoring its Energy cost.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/439c4fa7c8c47cba41df8bce3fe3c8068d297382-744x1039.png"},{"n":"Rhasa the Sunderer","d":"Chaos","m":6,"k":{},"t":"I cost 1 Energy less for each card in your trash.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png"},{"n":"Mindsplitter","d":"Chaos","m":7,"k":{},"t":"When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8753058698cff6455da6cccd13a7fe901a164051-744x1039.png"},{"n":"Maddened Marauder","d":"Chaos","m":4,"k":{"tank":1},"t":"[Tank] / When you play me, move a unit from a battlefield to its base.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f3a2ab8e5894e0dd1b625ee29f3304e7832ef9a-744x1039.png"},{"n":"Zaunite Bouncer","d":"Chaos","m":2,"k":{},"t":"When you play me, return another unit at a battlefield to its owner's hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f4e8258e3920e4a4654cfe74faf8c266f2aa5dd-744x1039.png"},{"n":"Zephyr Sage","d":"Calm","m":6,"k":{"shield":1},"t":"[Shield]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7664b03bb107954195153d9f2f86c5d63682fa4b-744x1039.png"},{"n":"Solari Shieldbearer","d":"Calm","m":2,"k":{},"t":"When you play me, stun a unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9387ea6480c9fd6991760b07a178c07a5fcf1c57-744x1039.png"},{"n":"Poro Herder","d":"Calm","m":3,"k":{},"t":"When you play me, if you control a Poro, buff me and draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/166b718a8517fcceac7e7d4f6acbc4fa0bbc2c55-744x1039.png"},{"n":"Sunlit Guardian","d":"Calm","m":3,"k":{"shield":1,"tank":1},"t":"[Shield] / [Tank]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/28bce7a662b9008f65565300f828d98790a641e1-744x1039.png"},{"n":"Playful Phantom","d":"Calm","m":5,"k":{},"t":"","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3171ef8c7968b0dfe088725b9721b19d175bdb1e-744x1039.png"},{"n":"Clockwork Keeper","d":"Calm","m":2,"k":{},"t":"As you play me, you may pay 1 Calm Power as an additional cost. If you do, draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"},{"n":"Scrapyard Champion","d":"Fury","m":5,"k":{},"t":"[Legion] — When you play me, discard 2, then draw 2.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10f096d2b469fd73329386e5efe88c9bec667d7c-744x1039.png"},{"n":"Dangerous Duo","d":"Fury","m":3,"k":{},"t":"[Legion] — When you play me, give a unit +2 Might this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c02ea9e438d407c739276b788e015ac93843651-744x1039.png"},{"n":"Noxus Hopeful","d":"Fury","m":4,"k":{},"t":"[Legion] — I cost 2 Energy less.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"},{"n":"Legion Rearguard","d":"Fury","m":2,"k":{"accelerate":1},"t":"[Accelerate]","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png"},{"n":"Chemtech Enforcer","d":"Fury","m":2,"k":{"assault":2},"t":"[Assault 2] / When you play me, discard 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19dcf211457d9c9c6e9ea0cd32af76c2c92a3160-744x1039.png"},{"n":"Brazen Buccaneer","d":"Fury","m":5,"k":{},"t":"As you play me, you may discard 1 as an additional cost. If you do, reduce my cost by 2 Energy.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d481971f7560e7235e7d6934767da18daa019eff-744x1039.png"},{"n":"Kadregrin the Infernal","d":"Fury","m":9,"k":{},"t":"When you play me, draw 1 for each of your [Mighty] units.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/733c32b1fccc7e2983cbb3586358152f90a6df04-744x1039.png"},{"n":"Whiteflame Protector","d":"Calm","m":8,"k":{},"t":"When you play me, give a unit +8 Might this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png"},{"n":"Raging Firebrand","d":"Fury","m":4,"k":{},"t":"When you play me, the next spell you play this turn costs 5 Energy less.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9566fc064c098bd7f3540f3074dc6353c7ca5663-744x1039.png"},{"n":"Brynhir Thundersong","d":"Fury","m":5,"k":{},"t":"When you play me, opponents can't play cards this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44e805aa0f2928acf1156eef692403df319b333a-744x1039.png"},{"n":"Mountain Drake","d":"Body","m":10,"k":{},"t":"","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8a9c1d334b217e9bd0b23dfca2054de4d0b90ff1-744x1039.png"},{"n":"Kinkou Monk","d":"Body","m":4,"k":{},"t":"When you play me, buff up to two other friendly units.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/648b22c6f419ee55723247bbf4c3ac10f0be9ab5-744x1039.png"},{"n":"Pit Rookie","d":"Body","m":2,"k":{},"t":"When you play me, buff another friendly unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png"},{"n":"First Mate","d":"Body","m":3,"k":{},"t":"When you play me, ready another unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png"},{"n":"Kraken Hunter","d":"Body","m":5,"k":{"accelerate":1,"assault":1},"t":"[Accelerate] / [Assault] / As you play me, you may spend any number of buffs as an additional cost. Reduce my cost by 1 Body Power for each buff you spend.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/51aab4710d000a9c1e665a37ef8c919ff11b0282-744x1039.png"},{"n":"Carnivorous Snapvine","d":"Body","m":6,"k":{},"t":"When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5ceaec3452d623931b5ac93d0af26b180b9646de-744x1039.png"},{"n":"Wildclaw Shaman","d":"Body","m":3,"k":{},"t":"When you play me, you may spend a buff to buff me and ready me.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7abc938fee4ba397f52c8ea60d350857a7517b0c-744x1039.png"},{"n":"Mega-Mech","d":"Mind","m":8,"k":{},"t":"","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f71db7b62798a2a10a1ab0d293c26ac9dd163c6a-744x1039.png"},{"n":"Lecturing Yordle","d":"Mind","m":2,"k":{"tank":1},"t":"[Tank] / When you play me, draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"},{"n":"Thousand-Tailed Watcher","d":"Mind","m":7,"k":{"accelerate":1},"t":"[Accelerate] / When you play me, give enemy units -3 Might this turn, to a minimum of 1 Might.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"},{"n":"Sprite Mother","d":"Mind","m":3,"k":{},"t":"When you play me, play a ready 3 Might Sprite unit token with [Temporary] here.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png"},{"n":"Beast Below","d":"Chaos","m":8,"k":{},"t":"When you play me, return another friendly unit and an enemy unit to their owners' hands.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d27a56111c68c651099d7b73b22a54a825458857-744x1039.png"},{"n":"Pickpocket","d":"Mind","m":3,"k":{},"t":"When you play me, you may kill a gear with Energy cost no more than 1 Energy. If you do, play a Gold gear token exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png"},{"n":"Dropboarder","d":"Mind","m":4,"k":{},"t":"When you play me, if you control two or more gear, ready me.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8572e4cb5af60dd548e3b87374ff1b12840d981a-744x1039.png"},{"n":"Sandshifter","d":"Order","m":6,"k":{},"t":"When you play me, kill an enemy unit with 3 Might or less.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/57f72b30862074bb5d1f302e86ee3cec024cd980-744x1039.png"},{"n":"Battering Ram","d":"Fury","m":5,"k":{},"t":"I cost 1 Energy less for each card you've played this turn, to a minimum of 1 Energy.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5661f07778201b236b014a6078003cde9af57cdd-744x1039.png"},{"n":"Ivern - Nurturer","d":"Calm","m":4,"k":{},"t":"When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. Then if you revealed a Bird, Cat, Dog, or Poro, do this: [Buff] a friendly unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png"},{"n":"Insightful Investigator","d":"Chaos","m":3,"k":{},"t":"When you play me, choose an opponent. They reveal their hand. You may pay 2 XP to choose a card from their hand. If you do, they discard that card and draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3540a748211afd35b9ef4873dae0850c238fa964-744x1039.png"},{"n":"Card Sharp","d":"Mind","m":3,"k":{},"t":"When you play me, you and each opponent may play a Gold gear token exhausted. For each opponent who did, you play a Gold gear token exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8bfd5dc22473d439cd78d5a3cb23ed03de66953d-744x1039.png"},{"n":"Jaull-Fish","d":"Body","m":6,"k":{"accelerate":1},"t":"[Accelerate] / I cost 2 Energy less for each of your [Mighty] units.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/56a31630910179a1fb2f2ddf3e6e5c9627bddf5e-744x1039.png"},{"n":"Buhru Captain","d":"Body","m":3,"k":{},"t":"When you play me, you may draw 1 or buff me.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9f5186bd42c23f75ea84186aa2cb945cc02a222e-744x1039.png"},{"n":"Trove Golem","d":"Order","m":9,"k":{},"t":"When you play me, play four Gold gear tokens exhausted.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e5b0966cc00203db1036b6fa95360541f72ae131-744x1039.png"},{"n":"Disarming Rake","d":"Calm","m":2,"k":{},"t":"When you play me, you may kill a gear.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png"},{"n":"Royal Guard","d":"Order","m":2,"k":{},"t":"When you play me, play a 2 Might Sand Soldier unit token here.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/919d79a3f5a38c78476e6414a898a0dc7b385629-744x1039.png"},{"n":"Aspiring Engineer","d":"Mind","m":3,"k":{},"t":"When you play me, return a gear from your trash to your hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5d61995ae384bcee56838beb0eb6d83bf5faefad-744x1039.png"},{"n":"Fizz - Trickster","d":"Chaos","m":3,"k":{},"t":"When you play me, you may play a spell from your trash with Energy cost no more than 3 Energy, ignoring its Energy cost. Recycle that spell after you play it.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"},{"n":"Royal Entourage","d":"Calm","m":4,"k":{},"t":"When you play me, ready or exhaust a legend.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a6f3ce580860fe80fdf1b41533ba89b5060e946a-744x1039.png"},{"n":"Void Drone","d":"Fury","m":3,"k":{},"t":"I cost 2 Energy less to play from anywhere other than your hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/589dde45bc610eb83bc808803e4becf8a6d2da84-744x1039.png"},{"n":"Bubble Bot","d":"Mind","m":3,"k":{},"t":"When you play me, ready another friendly Mech.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c0fe9df24ae4b8a5b4fb8276b1bd6c5a5f5f7b2b-744x1039.png"},{"n":"Ornn - Blacksmith","d":"Calm","m":5,"k":{},"t":"When you play me or when I hold, look at the top 4 cards of your Main Deck. You may reveal a gear from among them and draw it. Then recycle the rest.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/77b48a28f48f26714f4bcf860379945a2d7186aa-744x1039.png"},{"n":"Needlessly Large Yordle","d":"Calm","m":5,"k":{"shield":5,"tank":1},"t":"[Shield 5] / [Tank] / I cost 2 Energy and 1 Calm Power less for each point you scored from holding this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/952dcaf9fd4b5f3e8592d140c11d792175597da1-744x1039.png"}].sort((a,b)=>a.n<b.n?-1:1);
+let SPELLS=[{"n":"Hextech Ray","d":"Fury","e":1,"p":1,"fx":"dmg","v":3,"tg":"enemy","t":"ACTION (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png"},{"n":"Incinerate","d":"Fury","e":2,"p":0,"fx":"dmg","v":2,"tg":"enemy","t":"ACTION (play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/46e4eaada1412f9b6c24751bdb3932c6a51e905f-744x1039.png"},{"n":"Disintegrate","d":"Fury","e":4,"p":0,"fx":"dmg","v":3,"tg":"enemy","t":"ACTION (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If this kills it, draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a27374ac3a81f3dfefb43c3c3237c23b4883cb5a-744x1039.png"},{"n":"Void Seeker","d":"Fury","e":3,"p":1,"fx":"dmg","v":4,"tg":"enemy","t":"ACTION (Play on your turn or in showdowns.)\nDeal 4 to a unit at a battlefield. Draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"},{"n":"Rune Prison","d":"Calm","e":2,"p":1,"fx":"stun","v":0,"tg":"enemy","t":"ACTION (Play on your turn or in showdowns.)\nStun a unit. (It doesn't deal combat damage this turn.)","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"},{"n":"Discipline","d":"Calm","e":2,"p":0,"fx":"pump","v":2,"tg":"friend","t":"REACTION (Play any time, even before spells and abilities resolve.)\nGive a unit +2 Might this turn. Draw 1.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"},{"n":"Primal Strength","d":"Body","e":4,"p":1,"fx":"pump","v":7,"tg":"friend","t":"ACTION (Play on your turn or in showdowns.)\nGive a unit +7 Might this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png"},{"n":"Punch First","d":"Body","e":1,"p":2,"fx":"pump","v":5,"tg":"friend","t":"[ACTION] (Play on your turn or in showdowns.)\r\nGive a unit +5 Might this turn.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d124efad90ff61d4ac29ee69fe71e48a7cd6ece2-744x1039.png"},{"n":"Cleave","d":"Fury","e":1,"p":0,"fx":"assault","v":3,"tg":"friend","t":"ACTION (Play on your turn or in showdowns.)\nGive a unit ASSAULT 3 this turn. (+3 Might while it's an attacker.)","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"},{"n":"Rebuke","d":"Chaos","e":2,"p":2,"fx":"bounce","v":0,"tg":"enemy","t":"ACTION (Play on your turn or in showdowns.)\nReturn a unit at a battlefield to its owner's hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"},{"n":"Gust","d":"Chaos","e":1,"p":0,"fx":"bounce3","v":0,"tg":"enemy","t":"REACTION (Play any time, even before spells and abilities resolve.)\nReturn a unit at a battlefield with 3 Might or less to its owner's hand.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"},{"n":"Vengeance","d":"Order","e":4,"p":2,"fx":"kill","v":0,"tg":"enemy","t":"Kill a unit.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"},{"n":"Falling Comet","d":"Mind","e":5,"p":0,"fx":"dmg","v":6,"tg":"enemy","t":"[Action] (Play on your turn or in showdowns.)\nDeal 6 to a unit at a battlefield.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eaaf300a07d5b2927fe9a601d70f2a01b512cc7e-744x1039.png"},{"n":"Blast of Power","d":"Order","e":6,"p":1,"fx":"kill","v":0,"tg":"enemy","t":"[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield.","img":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/026f851a703601fce4142c0791e913377c170b47-744x1039.png"}];
+let SRC="bundled";
+const DOM={Fury:"#c8453a",Calm:"#3f9a6a",Mind:"#3b74c8",Body:"#d07f2a",Chaos:"#8650c0",Order:"#c9a334"};
+const domc=d=>DOM[d]||"#6f7b80";
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let artOK=null;
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const ri=(r,a,b)=>a+Math.floor(r()*(b-a+1));
+const pick=(r,a)=>a[Math.floor(r()*a.length)];
+function cart(ls){let o=[[]];for(const l of ls){const n=[];for(const x of o)for(const y of l)n.push(x.concat([y]));o=n}return o}
+const split=n=>{const i=n.indexOf(" - ");return i<0?[n,""]:[n.slice(0,i),n.slice(i+3)]};
+const initials=n=>split(n)[0].split(/[\s-]+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("");
+const kwText=k=>{const o=[];if(k.assault)o.push("Assault "+k.assault);if(k.shield)o.push("Shield "+k.shield);if(k.ganking)o.push("Ganking");if(k.tank)o.push("Tank");if(k.deflect)o.push("Deflect");return o};
+
+/* ---------- engine ---------- */
+const opts=u=>u.loc==="base"?["stay","A","B"]:(u.k.ganking?["stay",u.loc==="A"?"B":"A"]:["stay"]);
+const uBy=(p,id)=>p.units.find(u=>u.id===id);
+const bBy=(p,id)=>p.bfs.find(b=>b.id===id);
+function targets(p,s){const d=SPELLS[s.i];
+  if(d.tg==="enemy")return p.units.filter(u=>u.side==="opp"&&(d.fx!=="bounce3"||u.m<=3)).map(u=>u.id);
+  return p.units.filter(u=>u.side==="me"&&u.ready&&opts(u).length>1).map(u=>u.id)}
+function costOf(p,plan){let e=0,w=0;for(const s of p.spells){const t=plan.spells[s.id];if(t==null)continue;const d=SPELLS[s.i];e+=d.e;w+=d.p;const u=uBy(p,t);if(u.side==="opp"&&u.k.deflect)w+=u.k.deflect}return{e,w}}
+function simR(p,plan,resp){
+  const c=costOf(p,plan);
+  if(c.e>p.E||c.w>p.P)return{valid:false,err:`This turn needs ${c.e} Energy and ${c.w} Power. You have ${p.E} Energy and ${p.P} Power.`,c};
+  const stun=new Set(),pre={},buff={},gone={},cast=[];
+  for(const s of p.spells){const t=plan.spells[s.id];if(t==null)continue;const d=SPELLS[s.i];const u=uBy(p,t);cast.push({n:d.n,t:u.n,defl:u.side==="opp"&&u.k.deflect});
+    if(d.fx==="dmg")pre[t]=(pre[t]||0)+d.v;else if(d.fx==="stun")stun.add(t);else if(d.fx==="pump"||d.fx==="assault")(buff[t]=buff[t]||[]).push({n:d.n,v:d.v});
+    else if(d.fx==="bounce"||d.fx==="bounce3")gone[t]="returned to hand";else if(d.fx==="kill")gone[t]="killed"}
+  const dest={};
+  for(const u of p.units.filter(u=>u.side==="me")){const d=plan.moves[u.id]||"stay";dest[u.id]=d;
+    if(d!=="stay"&&(!u.ready||!opts(u).includes(d)))return{valid:false,err:`${u.n} can't move there.`,c}}
+  // The opponent's trick, cast after you commit: it hits one of your attackers or pumps one of their defenders.
+  let ot=null;const aPre={},aStun=new Set(),aGone={},dBuff={};
+  if(resp&&p.trick){const d=SPELLS[p.trick.i],u=uBy(p,resp);ot={n:d.n,t:u.n,bf:u.side==="me"?dest[u.id]:u.loc,fx:d.fx,v:d.v};
+    if(d.fx==="dmg")aPre[resp]=d.v;else if(d.fx==="stun")aStun.add(resp);else if(d.fx==="bounce"||d.fx==="bounce3")aGone[resp]="returned to hand by "+d.n;else if(d.fx==="kill")aGone[resp]="killed by "+d.n;else if(d.fx==="pump")dBuff[resp]=d.v}
+  const conq=[],end={},log=[];
+  for(const bf of p.bfs){
+    const at=p.units.filter(u=>u.side==="me"&&dest[u.id]===bf.id);
+    if(bf.ctrl==="me"){end[bf.id]="me";log.push({bf,kind:at.length?"mine":"idle"});continue}
+    if(!at.length){end[bf.id]=bf.ctrl;log.push({bf,kind:"idle"});continue}
+    const df=p.units.filter(u=>u.side==="opp"&&u.loc===bf.id).map(u=>{const ob=dBuff[u.id]||0,hp=u.m+(u.k.shield||0)+ob,d=pre[u.id]||0;
+      return{n:u.n,m:u.m,sh:u.k.shield||0,ob,d,st:stun.has(u.id),gone:gone[u.id]||(d>=hp?"killed by damage":""),hp:Math.max(0,hp-d),out:stun.has(u.id)?0:hp}});
+    const live=df.filter(x=>!x.gone);
+    const ak=at.map(u=>{const b=buff[u.id]||[],tot=u.m+(u.k.assault||0)+b.reduce((a,x)=>a+x.v,0),hit=aPre[u.id]||0;
+      return{n:u.n,m:u.m,as:u.k.assault||0,b,tot,hit,st:aStun.has(u.id),gone:aGone[u.id]||(hit&&hit>=tot?"killed by "+ot.n:""),hp:Math.max(0,tot-hit),out:aStun.has(u.id)?0:tot}});
+    const la=ak.filter(x=>!x.gone);
+    if(!la.length){end[bf.id]=bf.ctrl;log.push({bf,kind:"stopped",ak,df});continue}
+    if(!live.length){conq.push(bf.id);end[bf.id]="me";log.push({bf,kind:"walk",ak,df});continue}
+    const aD=la.reduce((a,x)=>a+x.out,0),aH=la.reduce((a,x)=>a+x.hp,0),dH=live.reduce((a,x)=>a+x.hp,0),dD=live.reduce((a,x)=>a+x.out,0);
+    const clr=aD>=dH,wip=dD>=aH;
+    const res=clr&&!wip?"conquer":clr?"trade":"repelled";
+    if(res==="conquer"){conq.push(bf.id);end[bf.id]="me"}else end[bf.id]=bf.ctrl;
+    log.push({bf,kind:"combat",ak,df,aD,aH,dH,dD,clr,wip,res})}
+  const all=p.bfs.every(b=>b.ctrl==="me"||conq.includes(b.id));
+  const raw=p.my+conq.length;let win=false,fin=raw,cards=0;
+  if(raw>=8){if(all){win=true;fin=8}else{fin=7;cards=raw-7}}
+  const ctl=Object.values(end).filter(v=>v==="me").length;
+  return{valid:true,value:win?1000:fin*10+ctl,win,fin,cards,conq,ctl,log,cast,c,ot,dest,moved:Object.values(dest).filter(d=>d!=="stay").length}}
+// Every way the opponent can cast their trick against this plan (they pay its Energy; Deflect costs them 1 more Power).
+function respOpts(p,r0){if(!p.trick)return[];const d=SPELLS[p.trick.i];const hot=new Set(p.bfs.filter(b=>b.ctrl!=="me").map(b=>b.id));
+  if(d.fx==="pump")return p.units.filter(u=>u.side==="opp"&&p.units.some(m=>m.side==="me"&&r0.dest[m.id]===u.loc)).map(u=>u.id);
+  return p.units.filter(u=>u.side==="me"&&hot.has(r0.dest[u.id])&&(d.fx!=="bounce3"||u.m<=3)&&d.p+(u.k.deflect||0)<=p.trick.P).map(u=>u.id)}
+function sim(p,plan){const r0=simR(p,plan,null);if(!r0.valid||!p.trick)return r0;let w=r0;for(const t of respOpts(p,r0)){const r=simR(p,plan,t);if(r.value<w.value)w=r}w.noResp=r0;return w}
+function solve(p){
+  const mv=p.units.filter(u=>u.side==="me"&&u.ready&&opts(u).length>1);
+  const mc=cart(mv.map(opts)),sc=cart(p.spells.map(s=>[null,...targets(p,s)]));
+  let best=-1,opt=[],total=0,allIn=-1;
+  for(const s of sc){const plan={moves:{},spells:{}};p.spells.forEach((x,i)=>plan.spells[x.id]=s[i]);const c=costOf(p,plan);if(c.e>p.E||c.w>p.P)continue;
+    for(const m of mc){const pl={moves:{},spells:plan.spells};mv.forEach((u,i)=>pl.moves[u.id]=m[i]);
+      const r0=simR(p,pl,null);if(!r0.valid)continue;total++;
+      const one=m.length>1&&m[0]!=="stay"&&m.every(x=>x===m[0]);
+      if(r0.value<best&&!(one&&r0.value>allIn))continue;
+      let r=r0;if(p.trick){for(const t of respOpts(p,r0)){const x=simR(p,pl,t);if(x.value<r.value)r=x}if(r!==r0)r.noResp=r0}
+      if(one&&r.value>allIn)allIn=r.value;
+      if(r.value>best){best=r.value;opt=[{plan:pl,r}]}else if(r.value===best)opt.push({plan:pl,r})}}
+  opt.sort((a,b)=>(a.r.cast.length-b.r.cast.length)||(a.r.moved-b.r.moved));
+  return{best,opt,total,allIn,frac:total?opt.length/total:1}}
+
+const CODE={easy:"e",medium:"m",hard:"h",expert:"x"},UNCODE={e:"easy",m:"medium",h:"hard",x:"expert"};
+const BFN=["Sunken Temple","Ashen Ridge","Trifarian War Camp","Howling Abyss","Zaun Warrens","Bilgewater Docks","Targon's Peak","Shurima Sands","Ionian Grove","Piltover Plaza"];
+const DOMS=["Fury","Calm","Mind","Body","Chaos","Order"];
+const SPOOL={easy:[],medium:["Hextech Ray","Incinerate","Discipline","Cleave","Gust","Rune Prison","Punch First"],
+  hard:["Hextech Ray","Incinerate","Disintegrate","Void Seeker","Rune Prison","Discipline","Primal Strength","Punch First","Cleave","Rebuke","Gust","Vengeance","Falling Comet","Blast of Power"]};
+SPOOL.expert=SPOOL.hard;
+// Tricks the opponent can hold on Expert: everything that hurts an attacker or pumps a defender.
+const TRICKS=["Discipline","Punch First","Primal Strength","Hextech Ray","Incinerate","Void Seeker","Disintegrate","Rune Prison","Gust","Rebuke","Vengeance","Falling Comet","Blast of Power"];
+function gen(diff,r){
+  const D={easy:{n:[2,4],kw:false,exh:0,max:6},medium:{n:[3,4],kw:true,exh:.15,max:7},hard:{n:[3,4],kw:true,exh:.2,max:8},expert:{n:[4,5],kw:true,exh:.2,max:8}}[diff];
+  const big=diff==="hard"||diff==="expert";
+  // Each side plays one real deck identity: a legend's two domains. All 15 pairs exist as legends.
+  const pair=()=>{const a=DOMS.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return[a[0],a[1]]};
+  const myD=pair(),opD=pair();
+  const ok=u=>u.m<=D.max&&(D.kw||!(u.k.assault||u.k.shield||u.k.ganking));
+  const pool=UNITS.map((u,i)=>Object.assign({i},u)).filter(ok);
+  const used=new Set();
+  const draw=(side,f)=>{const ds=side==="me"?myD:opD;const c=pool.filter(u=>!used.has(u.i)&&ds.includes(u.d)&&(!f||f(u)));if(!c.length)return null;const u=pick(r,c);used.add(u.i);return u};
+  const mk=(u,side,loc,ready)=>({id:"u"+uid++,side,loc,ready,n:u.n,m:u.m,k:u.k,d:u.d,t:u.t,img:u.img});
+  let uid=0;const names=BFN.slice();for(let i=names.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[names[i],names[j]]=[names[j],names[i]]}
+  const a=r()<.45?"me":(r()<.88?"opp":null),b=r()<.88?"opp":null;
+  const bfs=[{id:"A",name:names[0],ctrl:a},{id:"B",name:names[1],ctrl:b}];
+  if(r()<.5){const t=bfs[0].ctrl;bfs[0].ctrl=bfs[1].ctrl;bfs[1].ctrl=t}
+  const units=[];
+  for(const bf of bfs){
+    if(bf.ctrl==="opp"){const n=r()<.12?0:ri(r,1,3);for(let i=0;i<n;i++){const u=draw("opp",D.kw&&r()<.35?x=>x.k.shield||x.k.deflect:null)||draw("opp");if(u)units.push(mk(u,"opp",bf.id,true))}}
+    if(bf.ctrl==="me"&&r()<.5){const g=D.kw&&r()<.6;const u=(g&&draw("me",x=>x.k.ganking))||draw("me");if(u)units.push(mk(u,"me",bf.id,r()<.8))}}
+  const n=ri(r,D.n[0],D.n[1]);
+  for(let i=0;i<n;i++){const u=draw("me",D.kw&&r()<.3?x=>x.k.assault:null)||draw("me");if(u)units.push(mk(u,"me","base",!(r()<D.exh)))}
+  const E=diff==="easy"?0:ri(r,big?3:2,big?6:3),P=diff==="easy"?0:ri(r,0,big?2:1);
+  const elig=SPELLS.map((s,i)=>i).filter(i=>SPOOL[diff].includes(SPELLS[i].n)&&myD.includes(SPELLS[i].d));
+  const castable=elig.filter(i=>SPELLS[i].e<=E&&SPELLS[i].p<=P);
+  const spells=[];
+  if(diff==="medium"&&castable.length)spells.push({id:"s0",i:pick(r,castable)});
+  if(big){if(!castable.length)return null;spells.push({id:"s0",i:pick(r,castable)},{id:"s1",i:pick(r,elig)})}
+  let trick=null;
+  if(diff==="expert"){const tp=SPELLS.map((s,i)=>i).filter(i=>TRICKS.includes(SPELLS[i].n)&&opD.includes(SPELLS[i].d));if(!tp.length)return null;
+    const i=pick(r,tp);trick={i,E:SPELLS[i].e,P:SPELLS[i].p+ri(r,0,1)}}
+  const holds=bfs.filter(x=>x.ctrl==="me").length;
+  const my=Math.max(ri(r,5,7),holds+3),opp=ri(r,3,7);
+  const mv=units.filter(u=>u.side==="me"&&opts(u).length>1).length;
+  if(mv<2||mv>5)return null;
+  return{diff,bfs,units,spells,E:spells.length?E:0,P:spells.length?P:0,my,opp,myD,opD,trick}}
+const nv=(p,id)=>{const pl={moves:{},spells:{}};p.units.forEach(u=>{if(u.side==="me"&&u.ready&&u.loc==="base")pl.moves[u.id]=id});const r=sim(p,pl);return r.valid?r.value:-1};
+function generate(diff,seed){
+  // Keep a board only if it teaches something: the obvious plays fall short of the best line.
+  const r=mulberry32(seed);let fb=null;const cap={easy:300,medium:300,hard:220,expert:160}[diff];
+  for(let k=0;k<900;k++){
+    if(fb&&k>cap)break;
+    const want=r()<.6;const p=gen(diff,r);if(!p)continue;
+    const s=solve(p);if(!s.total)continue;
+    if(s.best<=sim(p,{moves:{},spells:{}}).value)continue;
+    const naive=s.best>Math.max(nv(p,"A"),nv(p,"B"));
+    let ok=naive,strict=naive;
+    if(diff==="easy")ok=strict=naive&&s.frac<=.4;
+    if(diff==="medium")ok=strict=naive&&s.frac<=.25;
+    if(diff==="hard"){const ns=solve(Object.assign({},p,{spells:[]}));ok=s.best>ns.best&&s.frac<=.12;strict=ok&&s.allIn<s.best&&s.frac<=.08}
+    if(diff==="expert"){const ns=solve(Object.assign({},p,{spells:[],trick:null}));ok=s.best>ns.best&&s.frac<=.1&&s.allIn<s.best;
+      if(ok){const nt=solve(Object.assign({},p,{trick:null}));const blind=nt.opt.every(o=>sim(p,o.plan).value<s.best);strict=blind&&s.frac<=.05&&s.opt.length<=12}else strict=false}
+    if(ok&&!fb)fb={p,s};
+    if(strict&&(want===(s.best>=1000)||k>cap*.7)){p.seed=seed;return{p,s}}}
+  if(fb){fb.p.seed=seed;return fb}return null}
+
+/* ---------- state ---------- */
+let diff="medium",P=null,S=null,plan={moves:{},spells:{}},hist=[],sel=null,tried=false,peeked=false,review=false;
+const KEY="lethal-trainer-v1",AKEY="lethal-trainer-assist";
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let stats=store.get(KEY)||{};
+const st=d=>(stats[d]=stats[d]||{tried:0,solved:0,streak:0,best:0});
+let assist=store.get(AKEY);
+const clone=o=>JSON.parse(JSON.stringify(o));
+function change(f){if(review)return;hist.push(clone(plan));f();sel=null;draw()}
+
+/* ---------- drawing ---------- */
+// Riot's card CDN resizes on request: a 300px WebP is a small fraction of the
+// full PNG, and the same URL is reused everywhere so the browser cache serves repeats.
+function artUrl(u){return /^https:\/\/cmsassets\.rgpub\.io\/sanity\//.test(u)?u.split("?")[0]+"?w=300&fm=webp&q=80":u}
+const domTag=ds=>(ds||[]).map(d=>`<i style="background:${domc(d)}"></i>${esc(d)}`).join(" ");
+function card(u,extra){
+  const x=extra||{};const tag=x.plain?"span":"button";const [nm,sub]=split(u.n);
+  const chips=kwText(u.k).map(k=>`<span>${esc(k)}</span>`);
+  const tg=(x.mv?[`<span class="fr">${esc(x.mv)}</span>`]:[]).concat((x.tags||[]).map(t=>`<span>${esc(t)}</span>`));
+  const img=artOK===false||!u.img?"":`<img alt="" src="${esc(artUrl(u.img))}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+  const cls=["card",u.side==="opp"?"foe":"me",x.exh?"exh":"",x.sel?"sel":"",x.tg?"tg":"",x.mv?"mv":"",x.gone?"gone":""].join(" ");
+  return`<${tag} class="${cls}"${x.plain?"":` data-c="${esc(u.id)}"`} style="--dom:${domc(u.d)}" aria-label="${esc(u.n)}, Might ${u.m}${u.side==="opp"?", enemy":""}">
+  <span class="art">${img}<span class="gl">${esc(initials(u.n))}</span></span>
+  <span class="mt${x.up?" up":""}">${x.up||u.m}</span>${chips.length?`<span class="chips">${chips.join("")}</span>`:""}
+  ${tg.length?`<span class="tags">${tg.join("")}</span>`:""}<span class="nm">${esc(nm)}${sub?`<small>${esc(sub)}</small>`:""}</span></${tag}>`}
+function tagsFor(u){const t=[];for(const s of P.spells){if(plan.spells[s.id]===u.id){const d=SPELLS[s.i];
+  t.push(d.fx==="dmg"?`−${d.v} ${d.n}`:d.fx==="stun"?"Stunned":d.fx==="kill"?"Killed":d.fx.startsWith("bounce")?"Returned":`+${d.v} ${d.n}`)}}return t}
+function validTarget(u){if(!sel||sel.k!=="s")return false;const s=P.spells.find(x=>x.id===sel.id);return targets(P,s).includes(u.id)}
+function cardFor(u){
+  const d=plan.moves[u.id]||"stay";const tags=tagsFor(u);
+  const buff=P.spells.filter(s=>plan.spells[s.id]===u.id&&["pump","assault"].includes(SPELLS[s.i].fx)).reduce((a,s)=>a+SPELLS[s.i].v,0);
+  const gone=P.spells.some(s=>plan.spells[s.id]===u.id&&["bounce","bounce3","kill"].includes(SPELLS[s.i].fx));
+  return card(u,{exh:u.side==="me"&&!u.ready,sel:sel&&sel.k==="u"&&sel.id===u.id,tg:validTarget(u),mv:d!=="stay"?(u.loc==="base"?"from base":"from "+u.loc):"",tags,up:buff?u.m+buff:0,gone})}
+function dropOK(z){if(!sel||sel.k!=="u")return false;const u=uBy(P,sel.id);if(u.side!=="me"||!u.ready)return false;
+  const cur=plan.moves[u.id]||"stay";const to=z===u.loc?"stay":z;if(to===cur)return false;return opts(u).includes(to)}
+function draw(){
+  const p=P;const trk=n=>`<span class="trk" aria-hidden="true">${Array.from({length:8},(_,i)=>`<i class="${i<n?"on":""}${i===7?" g":""}"></i>`).join("")}</span>`;
+  $("score").innerHTML=`<div class="sd me"><span class="pt">${p.my}</span><span class="lb">You<br><span class="dm">${domTag(p.myD)}</span></span>${trk(p.my)}</div>
+  <div class="pid">Puzzle<b>${CODE[p.diff].toUpperCase()}-${p.seed}</b></div>
+  <div class="sd foe">${trk(p.opp)}<span class="lb" style="text-align:right">Opponent<br><span class="dm">${domTag(p.opD)}</span></span><span class="pt">${p.opp}</span></div>`;
+  const r=simR(p,plan,null);
+  const tk=p.trick?SPELLS[p.trick.i]:null;$("opz").hidden=!tk;
+  if(tk)$("opz").innerHTML=`<span data-o="1" style="display:contents">${card({id:"o",side:"opp",n:tk.n,m:"",k:{},d:tk.d,img:tk.img},{plain:1})}</span><span class="tx"><b>Opponent's hand: ${esc(tk.n)}</b><span class="cost"><span>${p.trick.E} Energy</span>${p.trick.P?`<span class="p">${p.trick.P} Power</span>`:""} open</span>${esc(body(tk.t))} They'll cast it after you commit, wherever it hurts you most.</span>`;
+  $("fields").innerHTML=p.bfs.map(bf=>{
+    const foes=p.units.filter(u=>u.side==="opp"&&u.loc===bf.id);
+    const here=p.units.filter(u=>u.side==="me"&&((plan.moves[u.id]||"stay")==="stay"?u.loc===bf.id:plan.moves[u.id]===bf.id));
+    const cc=bf.ctrl==="me"?`<span class="cc me">Yours · held this turn</span>`:bf.ctrl==="opp"?`<span class="cc opp">Opponent's</span>`:`<span class="cc none">Unclaimed</span>`;
+    let fc="";
+    if(assist&&r.valid){const e=r.log.find(x=>x.bf.id===bf.id);
+      if(e.kind==="combat")fc=`<div class="fc"><span>Your damage <span class="n">${e.aD}</span> vs their health <span class="n">${e.dH}</span></span><span>Their damage <span class="n">${e.dD}</span> vs your health <span class="n">${e.aH}</span></span>${tk?`<span>before ${esc(tk.n)}</span>`:""}<span class="v ${e.res==="conquer"?"ok":"no"}">${e.res==="conquer"?"Conquers":e.res==="trade"?"Both wiped":"Repelled"}</span></div>`;
+      else if(e.kind==="walk")fc=`<div class="fc"><span class="v ok">No defenders left · conquers</span></div>`;
+      else if(e.kind==="mine"&&here.some(u=>u.loc!==bf.id))fc=`<div class="fc"><span>Already yours and scored. Moving here adds nothing.</span></div>`}
+    const dz=dropOK(bf.id);
+    return`<div class="bf${dz?" drop":""}" data-z="${bf.id}" data-l="${bf.id}" role="group" aria-label="Battlefield ${bf.id}, ${esc(bf.name)}">
+      <div class="bh"><div class="bn"><b>${bf.id}</b><span>${esc(bf.name)}</span></div>${cc}</div>
+      ${bf.ctrl!=="me"?`<div class="row">${foes.length?foes.map(cardFor).join(""):`<span class="empty">No defenders</span>`}</div>`:""}
+      <div class="row atk"><span class="lbl">${bf.ctrl==="me"?"Your units here":"Your attackers"}</span>${here.map(cardFor).join("")||`<span class="empty">${dz?"Tap here to move":"None"}</span>`}</div>
+      ${fc}${dz?`<span class="hint">Move here</span>`:""}</div>`}).join("");
+  const home=p.units.filter(u=>u.side==="me"&&u.loc==="base"&&(plan.moves[u.id]||"stay")==="stay");
+  $("base").classList.toggle("drop",dropOK("base"));
+  $("baseRow").innerHTML=home.map(cardFor).join("")||`<span class="empty">Every unit has left base</span>`;
+  $("handZone").hidden=!p.spells.length;
+  if(p.spells.length){const c=costOf(p,plan);
+    const pips=(used,have,cls)=>`<span class="pip ${cls}">${Array.from({length:Math.max(used,have)},(_,i)=>`<i class="${i<used?(i>=have?"x":"u"):""}"></i>`).join("")}</span>`;
+    $("res").innerHTML=`<span>Energy <b class="n">${c.e}/${p.E}</b>${pips(c.e,p.E,"")}</span><span>Power <b class="n">${c.w}/${p.P}</b>${pips(c.w,p.P,"pw")}</span>`;
+    $("hand").innerHTML=p.spells.map(s=>{const d=SPELLS[s.i];const t=plan.spells[s.id];const tu=t?uBy(p,t):null;
+      const txt=d.t.split("\n").slice(1).join(" ")||d.t;
+      return`<button class="spell${t?" cast":""}${sel&&sel.k==="s"&&sel.id===s.id?" sel":""}" data-s="${s.id}">
+        ${card({id:"x",side:"me",n:d.n,m:"",k:{},d:d.d,img:d.img},{plain:1})}
+        <span class="tx"><b>${esc(d.n)}</b><span class="cost"><span>${d.e} Energy</span>${d.p?`<span class="p">${d.p} Power</span>`:""}</span><span>${esc(txt)}</span>${tu?`<span class="on">Cast on ${esc(tu.n)}. Tap to take back.</span>`:""}</span></button>`}).join("")}
+  ins();
+  $("undo").disabled=!hist.length||review;$("reset").disabled=review;
+  $("lock").textContent=review?"Next puzzle":"Lock in turn";$("lock").className="btn "+(review?"nx":"go");
+  stats_();
+  document.querySelectorAll(".card img").forEach(im=>{const ok=()=>{artOK=true;im.closest(".card").classList.add("real")};const bad=()=>{if(artOK!==true){artOK=false;noteArt()}im.remove()};
+    if(im.complete){im.naturalWidth?ok():bad()}else{im.addEventListener("load",ok);im.addEventListener("error",bad)}});
+  document.querySelectorAll(".seg [data-diff]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.diff===diff));
+  $("assist").checked=!!assist;
+  window.claude?.hot?.snapshot?.(()=>({diff,seed:P.seed,plan}))}
+function noteArt(){$("artNote").textContent="Card art is hidden here because this page can't load outside images; it shows when the page runs on your own site."}
+function stats_(){const s=st(diff);$("stats").innerHTML=`<span>First-try <b>${s.solved}/${s.tried}</b></span><span>Streak <b>${s.streak}</b></span><span>Best <b>${s.best}</b></span>`}
+function body(t){return esc((t||"").replace(/\((?:[^()]*)\)/g,"").replace(/\s+/g," ").trim())}
+function ins(){const el=$("ins");
+  if(review){el.innerHTML="<b>Showing the best line.</b> Look it over, then go to the next puzzle.";return}
+  if(!sel){el.innerHTML=`Tap a unit to move it${P.spells.length?", or a spell to cast it":""}. <em>Goal:</em> win this turn if you can. If not, score the most, then hold the most battlefields.`;return}
+  if(sel.k==="u"){const u=uBy(P,sel.id);const kw=kwText(u.k).join(", ");
+    let h=`<b>${esc(u.n)}</b> · Might ${u.m}${kw?" · "+esc(kw):""}${u.t?` · ${body(u.t)}`:""}`;
+    if(u.side==="opp")h+=u.k.deflect?` · <em>Your spells cost 1 more Power to target it.</em>`:"";
+    else if(!u.ready)h+=" · <em>Exhausted, it can't move this turn.</em>";
+    else if(opts(u).length<2)h+=" · <em>It can't move from here. Only Ganking units move between battlefields.</em>";
+    else h+=" · <em>Tap a glowing zone to move it.</em>";el.innerHTML=h;return}
+  const s=P.spells.find(x=>x.id===sel.id),d=SPELLS[s.i];el.innerHTML=`<b>${esc(d.n)}</b> · ${esc(d.e+" Energy"+(d.p?", "+d.p+" Power":""))} · ${body(d.t)} <em>Tap a glowing unit to target it.</em>`}
+
+/* ---------- results ---------- */
+const buffs=a=>{let s=`${esc(a.n)} <span class="n">${a.m}`;if(a.as)s+=` +${a.as} Assault`;a.b.forEach(b=>s+=` +${b.v} ${esc(b.n)}`);if(a.as||a.b.length)s+=` = ${a.tot}`;s+="</span>";const x=[];
+  if(a.gone)x.push(a.gone);else{if(a.hit)x.push(`took ${a.hit}, ${a.hp} health left`);if(a.st)x.push("stunned, deals 0")}return s+(x.length?` (${esc(x.join("; "))})`:"")};
+const defs=d=>{if(d.gone&&!d.d)return`${esc(d.n)} <span class="n">(${d.gone})</span>`;let s=`${esc(d.n)} <span class="n">${d.m}${d.sh?` +${d.sh} Shield`:""}${d.ob?` +${d.ob} from their trick`:""}</span>`;const x=[];
+  if(d.d)x.push(d.gone?`killed by ${d.d} damage`:`took ${d.d}, ${d.hp} health left`);if(d.st&&!d.gone)x.push("stunned, deals 0");return s+(x.length?` (${x.join("; ")})`:"")};
+function explain(p,r){const o=[];
+  if(r.cast.length)o.push(`<div class="st"><h3>Spells</h3><p>${r.cast.map(c=>`${esc(c.n)} on ${esc(c.t)}${c.defl?" (+1 Power for Deflect)":""}`).join(" · ")}. Paid <span class="n">${r.c.e}</span> Energy, <span class="n">${r.c.w}</span> Power.</p></div>`);
+  if(r.ot)o.push(`<div class="st f1"><h3>Their trick</h3><p>After you commit, they cast <b>${esc(r.ot.n)}</b> on ${esc(r.ot.t)} at ${esc(r.ot.bf)}.</p></div>`);
+  else if(p.trick&&r.valid)o.push(`<div class="st w1"><h3>Their trick</h3><p>This line plays around ${esc(SPELLS[p.trick.i].n)}: whatever they target with it, the result stays the same.</p></div>`);
+  for(const e of r.log){const h=`${e.bf.id} · ${esc(e.bf.name)}`;
+    if(e.kind==="idle")continue;
+    if(e.kind==="stopped"){o.push(`<div class="st f1"><h3>${h}</h3><p>${e.ak.map(buffs).join(", ")}: no attacker is left standing here. <b>No conquest.</b></p></div>`);continue}
+    if(e.kind==="mine"){o.push(`<div class="st"><h3>${h}</h3><p>Already yours and scored this turn, so moving in adds nothing.</p></div>`);continue}
+    if(e.kind==="walk"){o.push(`<div class="st w1"><h3>${h}</h3><p>${e.ak.map(buffs).join(", ")} move in${e.df.length?" after your spells cleared every defender":""}. No combat. <b>Conquered, +1.</b></p></div>`);continue}
+    o.push(`<div class="st ${e.res==="conquer"?"w1":"f1"}"><h3>${h}</h3><p>You attack with ${e.ak.map(buffs).join(", ")}: <span class="n">${e.aD}</span> damage and <span class="n">${e.aH}</span> health.</p>
+    <p>They defend with ${e.df.map(defs).join(", ")}: <span class="n">${e.dH}</span> health to clear, <span class="n">${e.dD}</span> damage back.</p>
+    <p>${e.clr?`You clear them (<span class="n">${e.aD} ≥ ${e.dH}</span>)${e.wip?`, but they kill all your attackers (<span class="n">${e.dD} ≥ ${e.aH}</span>). <b>Both wiped, no point.</b>`:` and survive (<span class="n">${e.dD} &lt; ${e.aH}</span>). <b>Conquered, +1.</b>`}`:`You can't clear them (<span class="n">${e.aD} &lt; ${e.dH}</span>). <b>Your attackers are recalled.</b>`}</p></div>`)}
+  const held=p.bfs.filter(b=>b.ctrl==="me").map(b=>esc(b.name));
+  let sc=`Start on <span class="n">${p.my}</span>${held.length?` (already held ${held.join(", ")})`:""}, ${r.conq.length} conquest${r.conq.length===1?"":"s"}. `;
+  if(r.win)sc+="You scored at every battlefield this turn, so that conquest is your 8th point. <b>You win.</b>";
+  else if(r.cards){const miss=p.bfs.filter(b=>b.ctrl!=="me"&&!r.conq.includes(b.id)).map(b=>esc(b.name));sc+=`Your 8th point would come from a conquest, but you didn't score ${miss.join(", ")} this turn. <b>Final point rule:</b> draw a card instead and stay on 7.`}
+  else sc+=`You end on <span class="n">${r.fin}</span>, holding <span class="n">${r.ctl}/2</span> battlefields into your opponent's turn.`;
+  o.push(`<div class="st${r.win?" w1":""}"><h3>Score</h3><p>${sc}</p></div>`);return`<div class="bd">${o.join("")}</div>`}
+const outcome=(p,r)=>r.win?"win the game":`score ${r.fin>p.my?(r.fin-p.my)+" point"+(r.fin-p.my>1?"s":""):"no points"}, ending on ${r.fin}${r.cards?" plus a card":""} and holding ${r.ctl}/2 battlefields`;
+function steps(p,pl){const o=[];for(const s of p.spells){const t=pl.spells[s.id];if(t!=null)o.push(`Cast <b>${esc(SPELLS[s.i].n)}</b> on ${esc(uBy(p,t).n)}`)}
+  for(const u of p.units.filter(u=>u.side==="me")){const d=pl.moves[u.id]||"stay";if(d!=="stay")o.push(`Move <b>${esc(u.n)}</b> to ${d}, ${esc(bBy(p,d).name)}`)}
+  return`<ol>${(o.length?o:["Pass"]).map(x=>`<li>${x}</li>`).join("")}</ol>`}
+function lock(){
+  if(review){next();return}
+  const r=sim(P,plan);const sh=$("sheet");$("ov").hidden=false;
+  if(!r.valid){sh.innerHTML=`<div class="vd er"><h2 id="vh">Can't do that</h2></div><p>${esc(r.err)}</p><div class="sa"><button class="btn go" data-a="close">Back to the board</button></div>`;sh.querySelector("button").focus();return}
+  const b=S.opt[0].r,ok=r.value===S.best;
+  if(!tried){tried=true;const s=st(diff);s.tried++;if(ok&&!peeked){s.solved++;s.streak++;s.best=Math.max(s.best,s.streak)}else s.streak=0;store.set(KEY,stats)}
+  sh.innerHTML=(ok?`<div class="vd ok"><h2 id="vh">${r.win?"Lethal":"Best turn"}</h2></div><p>${r.win?"You found the win.":"There was no win on this board, and you got the most out of it."} You ${outcome(P,r)}. ${S.opt.length>1?`${S.opt.length} lines get there.`:"It's the only line that does."}</p>`
+    :`<div class="vd no"><h2 id="vh">Not the best</h2></div><p>You ${outcome(P,r)}. The best turn would ${outcome(P,b)}.${b.win?" There's a win here.":""}${r.ot&&r.noResp&&r.noResp.value>r.value?` Without their trick you would ${outcome(P,r.noResp)}, but ${esc(r.ot.n)} answers this line.`:""}</p>`)+
+    `<div><h3 style="font:600 14px var(--body);color:var(--mut);margin:0 0 8px">What happened</h3>${explain(P,r)}</div><div id="solb"></div>
+    <div class="sa">${ok?`<button class="btn nx" data-a="next">Next puzzle</button>`:`<button class="btn go" data-a="close">Try again</button><button class="btn" data-a="peek">Show the best line</button><button class="btn" data-a="next">Skip</button>`}</div>`;
+  sh.querySelector(".sa button").focus()}
+function peek(){peeked=true;const b=S.opt[0];$("solb").innerHTML=`<div class="sol"><h3 style="font:600 18px var(--disp);margin:0">Best line${S.opt.length>1?` (1 of ${S.opt.length})`:""}</h3>${steps(P,b.plan)}${explain(P,b.r)}<div class="sa"><button class="btn" data-a="board">Show it on the board</button></div></div>`}
+function close(){$("ov").hidden=true}
+
+/* ---------- loading ---------- */
+function load(d,seed,keep){
+  diff=d;close();$("fields").innerHTML=`<p class="empty">Dealing a board…</p>`;$("baseRow").innerHTML="";P=null;
+  setTimeout(()=>{let g=null,s=seed;for(let k=0;k<20&&!g;k++){g=generate(d,s);if(!g)s=(s+7919)%900000+100000}
+    P=g.p;S=g.s;plan=keep||{moves:{},spells:{}};hist=[];sel=null;tried=false;peeked=false;review=false;
+    try{history.replaceState(null,"","#p-"+CODE[d]+"-"+P.seed)}catch(e){}
+    if(assist===null)assist=d==="easy";draw()},20)}
+const rs=()=>Math.floor(Math.random()*900000)+100000;
+function next(){load(diff,rs())}
+function fromHash(){const m=/^#p-([emhx])-(\d+)$/.exec(location.hash);if(!m)return false;const d=UNCODE[m[1]];if(P&&P.seed===+m[2]&&P.diff===d)return true;load(d,+m[2]);return true}
+
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-a]");
+  if(a){const k=a.dataset.a;if(k==="close")close();else if(k==="next")next();else if(k==="peek")peek();else if(k==="board"){plan=clone(S.opt[0].plan);review=true;close();draw()}return}
+  if(!P||!$("ov").hidden)return;
+  const df=e.target.closest("[data-diff]");if(df){load(df.dataset.diff,rs());return}
+  const sp=e.target.closest("[data-s]");
+  if(sp&&!review){const id=sp.dataset.s;if(plan.spells[id]!=null){change(()=>{plan.spells[id]=null});return}sel=sel&&sel.k==="s"&&sel.id===id?null:{k:"s",id};draw();return}
+  const c=e.target.closest("[data-c]");
+  if(c&&!sp){const u=uBy(P,c.dataset.c);
+    if(sel&&sel.k==="s"&&validTarget(u)){const sid=sel.id;change(()=>{plan.spells[sid]=u.id});return}
+    if(!review){sel=sel&&sel.k==="u"&&sel.id===u.id?null:{k:"u",id:u.id};draw()}return}
+  const z=e.target.closest("[data-z]");
+  if(z&&sel&&sel.k==="u"&&dropOK(z.dataset.z)){const u=uBy(P,sel.id);const to=z.dataset.z===u.loc?"stay":z.dataset.z;change(()=>{plan.moves[u.id]=to});return}
+  if(sel&&!e.target.closest(".bar")){sel=null;draw()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("ov").hidden)close();else if(sel){sel=null;draw()}}});
+$("ov").addEventListener("click",e=>{if(e.target.id==="ov")close()});
+$("undo").onclick=()=>{if(hist.length){plan=hist.pop();sel=null;draw()}};
+$("reset").onclick=()=>change(()=>{plan={moves:{},spells:{}}});
+$("lock").onclick=lock;
+/* ---------- hover to enlarge ---------- */
+{
+const Z=$("zoom");let tm=null,cur=null;
+const canHover=()=>matchMedia("(hover:hover) and (pointer:fine)").matches;
+function info(el){
+  const c=el.closest("[data-c]");if(c&&P){const u=uBy(P,c.dataset.c);if(u)return{n:u.n,d:u.d,m:u.m,k:u.k,t:u.t,img:u.img,foot:zFoot(u),gl:gloss(u.k)}}
+  const s=el.closest("[data-s]");if(s&&P){const x=P.spells.find(v=>v.id===s.dataset.s);if(x){const d=SPELLS[x.i];return{n:d.n,d:d.d,cost:d.e+" Energy"+(d.p?" · "+d.p+" Power":""),t:d.t,img:d.img,foot:""}}}
+  if(el.closest("[data-o]")&&P&&P.trick){const d=SPELLS[P.trick.i];return{n:d.n,d:d.d,cost:d.e+" Energy"+(d.p?" · "+d.p+" Power":""),t:d.t,img:d.img,foot:"In your opponent's hand. They cast it after you commit."}}
+  return null}
+const GL={assault:n=>`Assault ${n}: +${n} Might while attacking.`,shield:n=>`Shield ${n}: +${n} Might while defending.`,ganking:()=>"Ganking: can move from one battlefield to the other.",tank:()=>"Tank: must be dealt combat damage first.",deflect:()=>"Deflect: spells cost 1 more Power to target it.",accelerate:()=>"Accelerate: could enter play ready. No effect here."};
+const gloss=k=>Object.keys(k||{}).filter(x=>GL[x]).map(x=>GL[x](k[x])).join("\n");
+function zFoot(u){const o=[];if(u.side==="me"&&!u.ready)o.push("Exhausted: it can't move this turn.");
+  const tg=tagsFor(u);if(tg.length)o.push("This turn: "+tg.join(", ")+".");
+  if(u.side==="opp"&&u.k.deflect)o.push("Your spells cost 1 more Power to target it.");return o.join(" ")}
+function show(el){const x=info(el);if(!x)return;cur=el;
+  const [nm,sub]=split(x.n);const art=artOK===true&&x.img?`<img alt="" src="${esc(artUrl(x.img).replace("w=300","w=640"))}" referrerpolicy="no-referrer">`:"";
+  Z.innerHTML=art+`<div class="zt">${art?"":`<div class="zh"><span><b>${esc(nm)}</b>${sub?`<small>${esc(sub)}</small>`:""}</span>${x.m!=null&&x.m!==""?`<span class="zm">${x.m}</span>`:""}</div>
+    <div class="zd" style="--c:${domc(x.d)}"><i></i>${esc(x.d||"Colorless")}${x.cost?" · "+esc(x.cost):""}</div><div class="zx">${esc(String(x.t||"No rules text.").replace(/ \/ /g,"\n"))}</div>${x.gl?`<div class="zx zg">${esc(x.gl)}</div>`:""}`}<div class="zf">${esc(x.foot)}</div></div>`;
+  if(art&&!x.foot)Z.querySelector(".zt").remove();
+  Z.hidden=false;place(el);requestAnimationFrame(()=>Z.classList.add("on"))}
+function place(el){const r=el.getBoundingClientRect(),w=Z.offsetWidth,h=Z.offsetHeight,g=14,vw=innerWidth,vh=innerHeight;
+  let x=r.right+g;if(x+w>vw-8)x=r.left-g-w;if(x<8)x=Math.max(8,Math.min(vw-w-8,r.left+r.width/2-w/2));
+  let y=r.top+r.height/2-h/2;y=Math.max(8,Math.min(vh-h-8,y));Z.style.left=x+"px";Z.style.top=y+"px"}
+function hide(){clearTimeout(tm);tm=null;cur=null;Z.classList.remove("on");Z.hidden=true}
+document.addEventListener("pointerover",e=>{if(e.pointerType!=="mouse"||!canHover()||!$("ov").hidden)return;const el=e.target.closest(".card");if(!el||el===cur)return;
+  hide();tm=setTimeout(()=>show(el),350)});
+document.addEventListener("pointerout",e=>{const el=e.target.closest(".card");if(!el)return;if(e.relatedTarget&&el.contains(e.relatedTarget))return;hide()});
+for(const ev of ["scroll","pointerdown","keydown"])addEventListener(ev,hide,true);
+}
+
+$("assist").onchange=e=>{assist=e.target.checked;store.set(AKEY,assist);if(P)draw()};
+window.addEventListener("hashchange",fromHash);
+/* ---------- live cards from Riftcodex ---------- */
+const RC="https://api.riftcodex.com",RKEY="lethal-trainer-rc";
+const KWS="assault|shield|tank|ganking|deflect|accelerate";
+function parseText(txt){
+  const kw={};
+  for(let p of String(txt||"").split(/\n+/).map(s=>s.trim()).filter(Boolean)){
+    const re=new RegExp("^\\s*\\[?("+KWS+")\\]?\\s*(\\d+)?\\]?\\s*(\\(([^)]*)\\))?","i");let m;
+    while((m=re.exec(p))&&m[0].trim()){let n=m[2];if(!n&&m[4]){const x=/\+(\d+)\s*Might/i.exec(m[4]);n=x&&x[1]}kw[m[1].toLowerCase()]=+(n||1);p=p.slice(m[0].length)}
+    const rest=p.replace(/\([^)]*\)/g,"").trim();
+    if(!rest)continue;
+    if(/^(\[?legion\]?\s*[-—:]?\s*)?(when you play me|as you play me|i cost)/i.test(rest))continue;
+    return null}
+  return kw}
+const cap=s=>s?s[0].toUpperCase()+s.slice(1).toLowerCase():s;
+const ENT={"&gt;":">","&lt;":"<","&amp;":"&","&quot;":'"',"&#39;":"'","&nbsp;":" "};
+function rcText(c){const r=c.text?.rich;let s=r?String(r).replace(/<br\s*\/?>/gi,"\n").replace(/<\/p>\s*<p>/gi,"\n").replace(/<[^>]+>/g,""):String(c.text?.plain||"");
+  s=s.replace(/&[a-z#0-9]+;/gi,e=>ENT[e]||e);
+  return s.replace(/:rb_energy_(\d+):/g,"$1 Energy ").replace(/:rb_rune_rainbow:/g,"1 Power ").replace(/:rb_rune_(\w+):/g,(m,d)=>"1 "+cap(d)+" Power ").replace(/:rb_might:/g,"Might").replace(/:rb_(\w+):/g,"$1").replace(/\[>\]/g,"—").replace(/ +/g," ").trim()}
+function fromRC(items){
+  const units=[],seen=new Set(),byName={};
+  for(const c of items){
+    const md=c.metadata||{};if(md.alternate_art||md.overnumbered||md.signature)continue;
+    const ty=String(c.classification?.type||"");const a=c.attributes||{};
+    byName[c.name]=byName[c.name]||c;
+    const nm=String(c.name).replace(/, /," - "),sup=String(c.classification?.supertype||"");
+    if(!/^unit$/i.test(ty)||/token|signature/i.test(sup)||a.might==null||seen.has(nm))continue;
+    const tx=rcText(c);const kw=parseText(tx);if(!kw)continue;
+    seen.add(nm);
+    units.push({n:nm,d:cap((c.classification?.domain||[])[0]),m:+a.might,k:kw,t:tx,img:c.media?.image_url||""})}
+  const spells=SPELLS.map(s=>{const c=byName[s.n];if(!c)return s;const a=c.attributes||{};
+    return Object.assign({},s,{e:a.energy!=null?+a.energy:s.e,p:a.power!=null?+a.power:0,t:rcText(c)||s.t,img:c.media?.image_url||s.img})});
+  units.sort((a,b)=>a.n<b.n?-1:1);
+  return{units,spells,sets:[...new Set(items.map(c=>c.set?.label).filter(l=>l&&!/promo/i.test(l)))]}}
+async function loadRC(onPage){
+  const c=store.get(RKEY);if(c&&Date.now()-c.at<864e5&&c.units.length>=30)return c;
+  let items=[],page=1,pages=1;
+  do{const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),8000);
+    const r=await fetch(`${RC}/cards?size=100&page=${page}`,{signal:ctl.signal});clearTimeout(tm);
+    if(!r.ok)throw new Error("HTTP "+r.status);const j=await r.json();items=items.concat(j.items||[]);pages=Math.min(+j.pages||1,40);onPage(page,pages);page++}
+  while(page<=pages);
+  const o=fromRC(items);if(o.units.length<30)throw new Error("too few units");
+  o.at=Date.now();store.set(RKEY,o);return o}
+async function boot(){
+  $("fields").innerHTML=`<p class="empty" id="ld">Loading cards from Riftcodex…</p>`;
+  try{const o=await loadRC((i,n)=>{const l=$("ld");if(l)l.textContent=`Loading cards from Riftcodex… page ${i} of ${n}`});
+    UNITS=o.units;SPELLS=o.spells;SRC="riftcodex";
+    $("src").textContent=`Cards load live from Riftcodex: ${UNITS.length} units the solver can model${o.sets.length?`, from ${o.sets.join(", ")}`:""}.`}
+  catch(e){$("src").textContent=`Riftcodex couldn't be reached from this page, so it uses the bundled list of ${UNITS.length} units from Origins, Spiritforged, Unleashed and Vendetta (saved January 2027).`}}
+const start=d=>{boot().then(()=>{if(d&&d.diff&&d.seed){load(d.diff,d.seed,d.plan);return}if(!fromHash())load("medium",rs())})};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

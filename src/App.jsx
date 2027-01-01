@@ -11,6 +11,7 @@ import ConversionView from './components/ConversionView'
 import MetaTargetView from './components/MetaTargetView'
 import DrawOddsView from './components/DrawOddsView'
 import GoldfishView from './components/GoldfishView'
+import LethalTrainerView from './components/LethalTrainerView'
 import LegendsView from './components/LegendsView'
 import LegendAnalysis from './components/LegendAnalysis'
 import TournamentsView from './components/TournamentsView'
@@ -83,6 +84,7 @@ const PATH_TO_VIEW = {
   '/simulator': 'simulator',
   '/draws': 'draws',
   '/goldfish': 'goldfish',
+  '/lethal': 'lethal',
   '/legends': 'legends',
   '/tournaments': 'tournaments',
   '/history': 'history',
@@ -160,6 +162,14 @@ const NAV_ITEMS = [
     match: (v) => v === 'goldfish',
     icon: (
       <path d="M5 1a2 2 0 0 0-2 2v1.5a.5.5 0 0 0 .146.354l2.5 2.5a.5.5 0 0 1 0 .708l-2.5 2.5A.5.5 0 0 0 3 11.5V13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-1.5a.5.5 0 0 0-.146-.354l-2.5-2.5a.5.5 0 0 1 0-.708l2.5-2.5A.5.5 0 0 0 13 4.5V3a2 2 0 0 0-2-2H5zm6 1a1 1 0 0 1 1 1v1.293l-2.354 2.353a1.5 1.5 0 0 0 0 2.122L12 11.207V13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1.793l2.354-2.353a1.5 1.5 0 0 0 0-2.122L4 4.293V3a1 1 0 0 1 1-1h6z" />
+    ),
+  },
+  {
+    key: 'lethal',
+    label: 'Lethal Trainer',
+    match: (v) => v === 'lethal',
+    icon: (
+      <path d="M8 1a.5.5 0 0 1 .5.5V3h1a.5.5 0 0 1 0 1h-1v1.05A5.5 5.5 0 1 1 7.5 5.05V4h-1a.5.5 0 0 1 0-1h1V1.5A.5.5 0 0 1 8 1zm0 5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zm0 1.5a.5.5 0 0 1 .5.5v2.79l1.85 1.86a.5.5 0 0 1-.7.7l-2-2A.5.5 0 0 1 7.5 11V8a.5.5 0 0 1 .5-.5z" />
     ),
   },
   {
@@ -555,6 +565,8 @@ export default function App() {
           onToggleFavourite={toggleFavourite}
           onImport={importFavourites}
         />
+      ) : view === 'lethal' ? (
+        <LethalTrainerView />
       ) : loading ? (
         <div className="app-status">Loading data…</div>
       ) : view === 'meta' ? (
